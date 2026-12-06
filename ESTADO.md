@@ -1,0 +1,164 @@
+# ESTADO — El Consultorio de Lana
+*El misterio de las 12 muelitas doradas* · Última actualización: 2026-11-27
+
+Memoria del proyecto para retomarlo en cualquier sesión. Actualizar al cerrar cada paso.
+
+## Documentos de origen (`material_origen/`)
+`LEEME_PRIMERO.md`, `01`–`05`, `Guion_original.pdf` y `referencias/` (8 PNG).
+Prevalecen 01–04; la guía 05 (Adviento) es solo metodología (su propuesta de web clínica gratuita NO aplica).
+**El PDF es la autoridad del guion.** Verificado el 2026-11-27: `02_CUENTO_COMPLETO.md` coincide palabra por palabra con las 20 páginas del PDF (única diferencia: el PDF omite el `#` en el color turquesa `8FCACB`; usar `#8FCACB`).
+
+## Decisiones confirmadas por la autora (2026-11-27)
+- **Dra. Lana (identidad definitiva):** cabello largo, lacio, color miel, raya central; ojos negros brillantes tipo cuenta de amigurumi; nariz pequeña tejida; mejillas rosadas; sonrisa suave bordada; uniforme odontológico azul marino sobre camiseta blanca de manga larga; pendientes pequeños, collar dorado circular y reloj inteligente. 100 % crochet, sin rasgos humanos hiperrealistas ni estilo Pixar. (Autoridad visual: `perfil_dra_y_perez.png`, `dra_brazos_cruzados.png`, `poses_dra_referencia.png`.) Imágenes definitivas de referencia las entregará la autora cuando se necesiten.
+- **Pérez:** nunca cambia: cuerpo crema, orejas grandes con interior rosado, ojos negros tipo cuenta, chaleco turquesa, moño rojo, bolso marrón cruzado con una muelita blanca.
+- **Cofre mágico:** VIOLETA con detalles dorados. Todas sus versiones idénticas en diseño (cerrado, abierto vacío, parcialmente lleno, lleno con 12 muelitas). La referencia de escena (`cofre_escena_referencia.png`) lo muestra azul marino: usar solo como composición, no como color.
+- **Tomi y mamá: APROBADOS el 2026-11-28** mediante hojas de identidad guardadas en `referencias_oficiales/personajes/plantilla_tomi.webp` y `plantilla_mama.webp` (adjuntarlas SIEMPRE como referencia al generar escenas).
+  - Tomi: cabello castaño desordenado, suéter mostaza de cuello alto, pantalón beige, zapatos blancos; expresiones contento/curioso/nervioso/sorprendido.
+  - Mamá: cabello castaño oscuro ondulado a los hombros, cárdigan **rosa más oscuro (rosa viejo/terracota) aceptado por la autora** aunque el guion dice «rosa empolvado», pantalón crema, zapatos crema.
+  - Escala en escenas: Tomi ≈ 65 % de la altura de mamá, cabeza proporcionalmente más grande.
+- **Casita:** las versiones puerta cerrada / puerta abierta deben ser exactamente la misma casita (perspectiva, luz, colores, composición). Pérez debe entregarse como **imagen independiente con fondo transparente** para animarlo por código.
+- **Consultorio:** ya existe una versión visual aprobada que la autora entregará en la etapa del mapa (probable base: `consultorio_ultima_version.png`). Estilo: crochet mágico, colorido, tonos pastel cálidos, sin exceso de saturación ni de adornos. Objetos interactivos fácilmente identificables; el sillón dental completo y visible.
+- **Capítulo 12:** se desbloquea con las 11 primeras muelitas; la 12.ª se obtiene dentro del capítulo (12.04) y permite abrir el cofre. El botón «Siguiente capítulo» se sustituye por una acción especial de apertura del tesoro.
+- **Experiencia:** cuento mágico que cobra vida, no app convencional. Incorporar cuando corresponda: apertura animada de la puerta, destellos suaves y partículas, personajes con micro-movimientos, objetos interactivos con animación sutil que inviten a tocar, transiciones cuidadas, animación de cada muelita al unirse a la colección, apertura especial del cofre, efectos sonoros opcionales, opción de reducir movimiento. No sobrecargar; muy intuitivo para niños pequeños.
+- **Metodología:** pantalla por pantalla y capítulo por capítulo. NO generar todas las imágenes por adelantado: Claude pide solo las de la etapa en curso con nombre exacto, prompt completo, referencias, composición, dimensiones, relación de aspecto y necesidad de transparencia. Si una animación requiere varias imágenes de la misma escena, indicar qué elementos deben ser idénticos entre ellas.
+- **Pendiente (no inventar):** precio, dominio, enlace/checkout Hotmart, palabra mágica definitiva (`lib/lana/config-comercial.ts`, todo `null`).
+- **No publicar ni hacer push sin autorización explícita.** No modificar textos educativos sin consultar.
+
+## Inconsistencias del material (resueltas o abiertas)
+- Dra. Lana: guion dice «castaño claro con reflejos / ojos marrones»; la guía 03 y la autora confirman miel y ojos negros → **gana 03**.
+- Cap. 8: el cierre aparece en página aparte; sin consecuencia.
+- Referencias: `consultorio_colorido_referencia.png` (cofre violeta, más saturado) y `consultorio_ultima_version.png` (más pastel, base de composición).
+- Abierta: el mapa referencia 9:16; falta confirmar si se desea panorámico en escritorio (decidir en etapa 3).
+
+## Estilo v2 «tejido de verdad» (decisión 2026-11-29)
+- La autora quiere imágenes que parezcan **amigurumi real fotografiado** (fibras, puntadas, ropa de punto, hebras en el cabello, luz cálida de estudio, desenfoque suave solo en escenas narrativas; nítido en mapas), no dibujo animado. Candidatas en `referencias_oficiales/estilo_v2_candidato/`. Pedido/prompts: `docs/PILOTO_ESTILO_V2.md`.
+- **Prueba piloto superada (2026-11-29):** `perez_saludo_v2` (recorte limpio, 286 KB), `casa_cerrada_v2` y `casa_abierta_v2` (misma geometría; solo difieren puerta e interior y micro-textura) y escena Tomi+mamá (identidad correcta, zonas superior e inferior libres). Pesos tras WebP q82: 183–315 KB. Resolución recibida 941×1672 (9:16 exacto, algo menor que 1080×1920: aceptable).
+- Valores v2 por defecto: Pérez con orejas grandes y botones crema; mamá con cabello castaño oscuro ondulado a los hombros y aros de perla pequeños; Tomi sin mochila.
+- **Decisión narrativa:** al abrir la puerta de la casita se ve el **consultorio** en miniatura (sillón turquesa, lámpara, cajonera), coherente con el cap. 2. La imagen `casa_abierta_v2` sirve para la introducción y para cap02_p02 (no hace falta un tercer estado). Pérez se coloca delante, a la derecha del arco, para no tapar el interior.
+- **Introducción completa en v2 (2026-11-29):** `casa_cerrada_v2`, `casa_abierta_v2`, `perez_saludo_v2`, `intro_cofre_fondo_v2` (cofre violeta abierto y vacío a la derecha, 205 KB) y `perez_preocupado_v2` (233 KB) integrados en `lib/lana/contenido/intro.ts` (picaporte x .513 y .465 w .15 h .085; Pérez saludo delante a la derecha del arco; Pérez preocupado a la izquierda del cofre). Los archivos del estilo anterior se borraron de `public/lana/`; los originales siguen en `entrega_etapa3/lote_a/`.
+- **Aviso de coherencia de Pérez preocupado v2:** tiene **pies rosados** y mejillas como discos tejidos, mientras `perez_saludo_v2` tiene pies crema y rubor suave. Aceptado provisionalmente; se puede regenerar para igualarlo.
+- **Pendiente en v2:** plantillas de Lana/Tomi/mamá, muelitas, habitación de Tomi y mapa del consultorio.
+- Herramienta: `scripts/limpiar-sprite.mjs <entrada> <salida.webp>` limpia personajes con alfa (quita ruido, opacidad ~98 % → 100 %, halos) y recorta.
+
+## Lote E recibido (2026-11-29)
+- **Mapa real integrado:** `public/lana/escenas/consultorio_mapa.webp` (941×1672, 315 KB; todo nítido, sin personajes, los 12 objetos reconocibles). Las 12 zonas táctiles están calibradas en `lib/lana/contenido/doce-muelitas.ts` (verificado con superposición). Objetos del carrito (dentadura, vaso de cepillos, espejo, jeringa, aspirador, micromotor) a 65–75 % de la altura; sillón, lámpara, cofre y puerta en la pared.
+- **Dra. Lana y Tomi del mapa como capas: INTEGRADOS (2026-11-29).** `personajes/lana_mapa.webp` (740×1953) junto a la puerta (x .165, base .655, ancho .172) y `personajes/tomi_mapa.webp` (780×1940, mano levantada) a la derecha del sillón (x .62, base .66, ancho .119; mide 65 % de Lana). Limpiados con `scripts/limpiar-sprite.mjs`. El sillón queda completo. Si el sprite no existe, su zona se ve provisional.
+- **Hojas aprobadas:** `referencias_oficiales/personajes/plantilla_lana.webp` (4 vistas + 4 bustos) y `plantilla_lana_mascarilla.webp` (tapabocas azul claro y guantes turquesa, 2 vistas). Cabello algo más caramelo/cobrizo que «miel»; aceptado como coherente con `dra_lana_foto`. Original del consultorio vacío en `estilo_v2_candidato/consultorio_vacio_original.webp`.
+- `cap02_p03.webp` recibida e integrada (`public/lana/cap02/`): Lana saluda a Tomi y a mamá dentro del consultorio, con el carrito de instrumental; **ojo:** su encuadre no coincide exactamente con el mapa (el carrito está ~100 px más abajo), así que sirve como escena propia, no como edición del mapa.
+- **Revisión clínica pendiente (odontóloga):** anatomía del aspirador, jeringa triple, micromotor y dentadura del carrito.
+
+## Capítulo 2 programado (2026-11-29)
+- Contenido literal en `lib/lana/contenido/cap02.ts`; probado de punta a punta (llave → puerta → casita abierta → Lana → p04 → búsqueda de 3 objetos → muelita 02 → cierre; progreso 1 y 2 sin duplicar).
+- **Interacciones nuevas:** `buscar` (tocar objetos; `enOrden`, `avanzarAlTerminar`; opcional, se puede saltar con «Siguiente») y `capas` en una pantalla (personajes decorativos, p. ej. Pérez sobre la casita).
+- Pantallas 05 y 06 reutilizan `escenas/consultorio_mapa.webp`: el cepillo y el espejo son los del carrito; la muelita pequeña (`muelita_02`) se coloca por código en el suelo junto a la puerta (x .2, base y .64) y se ilumina en la 06.
+- Pérez aparece sobre la casita (p01–p02) con `perez_saludo_v2`.
+- **Cap. 2 con todo su arte (2026-11-29):** `cap02_p04.webp` (mamá toma la mano de Tomi; edición correcta de p03, 294 KB) y `objetos/llave_dorada.webp` (607×1199, crochet dorado con lazo turquesa, 117 KB). La llave se coloca en el césped junto a Pérez (x .52, base .25, ancho .09). Pantallas de la casita con `halo: "claro"` (halo blanco más intenso, a pedido de la autora) para que el texto se lea sobre tejado y hojas. Pendiente de aprobación visual de la autora.
+
+## Capítulo 3 en curso (2026-11-30)
+- Pedido completo en `docs/LOTE_G_CAPITULO_3.md` (8 imágenes: p01, p02, p05, p04, fondo sin sillón y 3 capas del sillón + completo). Recibida y aprobada: `cap03/cap03_p01.webp` (Pérez astronauta sobre el sillón, Tomi a la izquierda, Lana riendo, sin mamá). Pendiente el resto y programar `cap03.ts` (interacción de botones subir/bajar/reclinar).
+
+- **Decisión de la autora (cap. 3):** los botones del sillón están en el **reposabrazos izquierdo (el del lado del espectador izquierdo)** y por eso la Dra. Lana va a la **izquierda** del sillón en cap03_p02. Un primer intento de p02 en un chat nuevo de ChatGPT salió mal: estilo más de dibujo (caras lisas, gestos exagerados), cámara y proporciones distintas a la base. Se rehace partiendo de cap03_p01 aprobada y con expresiones sutiles.
+
+## Método de poses sueltas (2026-11-30)
+- Las ediciones de escenas completas en ChatGPT perdían tejido, cambiaban la cámara o el pelo de Tomi. **Nuevo método:** el fondo (consultorio, casita…) se mantiene y los personajes se piden como **hojas de poses sobre verde croma #00FF00** (3×2, misma escala) que se recortan con `scripts/extraer-poses.mjs <hoja> <salida> <prefijo>` (alfa suave, sin halo verde, sin reescalar). Se componen por código.
+- **18 poses integradas** en `public/lana/poses/` (webp con alfa, 30–55 KB c/u). Hojas originales en `referencias_oficiales/hojas_poses/`.
+  - **Tomi 01–06:** de pie neutro · de pie nervioso mirando a su izquierda · de pie mirando arriba · sentado de 3/4 · sentado reclinado · de pie con mano levantada.
+  - **Lana 01–06:** de frente · perfil señalando a la derecha · 3/4 manos juntas · riendo con mano en la boca · inclinada con mano abierta · con tapabocas y guantes.
+  - **Pérez 01–06:** saludando · con casco y puño en alto · con casco flotando · sentado de frente · mostrando bolsito abierto · preocupado con patita en la mejilla.
+- Tamaños aproximados (px): Tomi ~240×485 de pie; Lana ~200×497; Pérez ~354×485 (Pérez NO está a escala con Tomi/Lana: escalar por código; Tomi ≈ 65 % de la altura de Lana, Pérez ≈ cabeza de Tomi).
+- Cap. 3: las escenas p01/p02/p05 se componen con `cap03_fondo` (consultorio sin sillón) + capas del sillón + estas poses; p01 aprobada tal cual.
+
+## Sillón por capas y fondo del cap. 3 (2026-11-30)
+- **Recibidos e integrados:** `public/lana/cap03/cap03_fondo.webp` (consultorio sin sillón; 941×1672; ojo: aquí el mueble de la pared es una encimera continua y las mangueras no están, distinto al mapa) y `public/lana/objetos/sillon/` con `sillon_completo`, `sillon_base`, `sillon_asiento`, `sillon_respaldo` y `sillon_mangueras` (webp con alfa, **todos 890×962 con el mismo recuadro: se superponen sin huecos**). Verificado: apilar base+asiento+respaldo ≈ sillón completo. Script: `scripts/extraer-capas.mjs`. Originales en `referencias_oficiales/`.
+- **Prueba de composición aprobada en espíritu:** `docs/previews/cap03_p02_prueba.webp` = fondo + sillón (escala .42, esquina sup. izq. en x 300, y 650) + Tomi sentado `tomi_04` (altura 334 px) + Lana `lana_02` señalando los botones del reposabrazos **izquierdo** (altura 470 px, base y 1085) + Pérez con casco `perez_02` sobre el respaldo (altura 200 px) + dos botones dibujados por código (amarillo y lila) en el reposabrazos cercano.
+- **Sillón orientado:** respaldo a la izquierda y asiento hacia la derecha: Tomi sentado mira hacia la derecha/centro; `tomi_04` y `tomi_05` (reclinado) encajan.
+- **Pendiente:** programar `cap03.ts` con estas composiciones por capas y la interacción «Tú eres el piloto» (subir, bajar, reclinar con límites; alternativa por toque). p04 (fantasía espacial) sigue sin imagen; p01 = `cap03_p01.webp` aprobada.
+
+## Capítulo 3 programado (2026-11-30)
+- Contenido literal en `lib/lana/contenido/cap03.ts`. Probado a 375×812: 6 pantallas en orden; p02 y p05 compuestas por capas sobre `cap03_fondo` con el sillón y las poses sueltas (helper `capa()` en píxeles de 941×1672); progreso 1-2-3 sin duplicar; cierre con «Curiosidad» y secreto de Pérez.
+- **Interacción nueva `sillon` («Tú eres el piloto»):** base fija; asiento y respaldo suben/bajan (3 niveles de 1,8 % de la altura); el respaldo se reclina (3 niveles de 7°, pivote 40 % / 66 %); botones Subir, Bajar, Reclinar y Enderezar; en cada tope un mensaje amable («¡Ya está lo más abajo!»…); sin cronómetros ni errores; se puede saltar con «Siguiente»; `aria-label` con el estado; con movimiento reducido la transición se apaga. Botones de reposabrazos: `objetos/boton_amarillo|lila.webp` (generados por código).
+- Pantalla 03.03 solo muestra el sillón (sin personajes) para que el niño sea el piloto.
+- **Proporciones corregidas (2026-12-01):** Tomi salía demasiado grande dentro de `sillon_con_tomi` (cabeza mayor que la de Lana). Se redujo el sillón+Tomi a escala .36 → (323,685, 300×368) y Lana_02 a 455 px de alto en x 94 (base y 1110); botones 15 px en (350,857) y (369,860). Regla: cabeza de Tomi ≈ 75 % de la de Lana.
+- **RESUELTO (2026-12-01): `objetos/sillon/sillon_con_tomi.webp`** (832×1022, 253 KB) — ChatGPT entregó el sillón con Tomi sentado derecho sobre verde (mismo ángulo y escala que `sillon_completo`); recortado con `extraer-capas.mjs` junto al sillón liso (recuadro común left 198, top 78). Colocado en (302,625, 349×429) en p02 y p05. Botones de reposabrazos ahora a la izquierda de la mano de Tomi (334 y 356, y 826–829, 18 px); Lana_02 en x 112. Ya no se usan `tomi_04`/`tomi_05` en el sillón. Original en `referencias_oficiales/hojas_poses/sillon_con_tomi_original.webp`.
+- **Pose objetivo de Tomi (2026-12-01):** la autora quiere a Tomi **sentado derecho, espalda pegada al respaldo, mirando al frente, manos en los reposabrazos, piernas hacia delante sobre el asiento** (referencia: `para_chatgpt/referencia_pose_tomi_sentado.png`). Las poses sueltas tomi_04 (inclinado) y tomi_05 (reclinado) no lo logran. Se pide a ChatGPT una pieza `sillon_con_tomi` sobre verde, mismo lienzo y ángulo que `sillon_completo`, para sustituir SILLON + Tomi en p02/p05.
+- **Ajuste final p02/p05 (2026-12-01):** a pedido de la autora, Tomi más atrás en el asiento (`TOMI_RECLINADO` en 376,718, giro −9°) y, en p02, Pérez de pie sobre la **encimera de la derecha** (585,632; 93×128), entre la lámpara y el dispensador de jabón, sin tapar la cabeza de la lámpara. Aviso: si la autora ve la versión anterior, recargar con Ctrl+F5 (caché).
+- **Tomi con la espalda en el respaldo (2026-12-01):** había un hueco entre su espalda y el respaldo. Las capas de escena aceptan ahora `giro` (grados) y `origen` (transform-origin); Tomi reclinado = `TOMI_RECLINADO` en `cap03.ts`: (396,704, 207×280) girado −9° con origen 18 % / 82 %. Probado también −12° y −15°: con más giro los pies se levantan del asiento.
+- **Tomi bien sentado (2026-12-01):** la autora notó que Tomi no estaba sentado en el asiento (pose de silla con las piernas colgando). Ahora usa `tomi_05` (reclinado) en p02 y p05 en (410,700, 207×280): espalda contra el respaldo, cadera sobre el cojín, piernas a lo largo del asiento, pies al final del cojín. `tomi_04` (sentado de silla) NO sirve para este sillón largo e inclinado.
+- **Corrección de proporciones (2026-12-01):** la autora vio que en p02 los botones caían sobre el asiento (junto al codo de Tomi) y no sobre el reposabrazos, y que Tomi quedaba demasiado grande. Ahora: botones sobre el reposabrazos (360,822 y 392,827; 20 px), dedo de Lana sobre ellos (Lana_02 h 422 en x 142), Tomi sentado h 283 (≈65 % de Lana), Pérez h 170. p05: Tomi_05 h 280, Lana_05 h 427, Pérez_04 h 130. Regla: Lana ≈ 425 px, Tomi de pie ≈ 275 px en el fondo del cap. 3 (el carrito está ~110 px más arriba que en cap02_p03).
+- **Capítulo 3 COMPLETO (2026-12-01):** `cap03/cap03_p04.webp` recibida: ChatGPT entregó escenas completas (sillón volando con Tomi reclinado saludando + Pérez flotando con casco, cielo nocturno tejido, planetas y luna) en vez de solo el fondo. Se usó la segunda versión (cielo despejado arriba) recortada a 9:16 exacto (982→901 px de ancho, sin deformar; 262 KB). La otra queda en `referencias_oficiales/estilo_v2_candidato/cap03_p04_alternativa.webp`. Texto claro sobre fondo oscuro con `halo: "oscuro"` (clase `.texto-sobre-oscuro`). Pendiente de aprobación visual de la autora.
+
+## Capítulo 3 APROBADO por la autora (2026-12-01)
+- Aprobadas las pantallas 2 y 5 tras ajustar proporciones. Siguiente: capítulo 4 «Una estrella sobre mi cabeza» (lámpara). Pedido en `docs/LOTE_H_CAPITULO_4.md`: hoja de poses de Pérez (gafas de sol, buscando), fondo sin lámpara y lámpara encendida/apagada sobre verde. Pantallas 04.01 y 04.05 reutilizan arte existente (sillon_con_tomi y mapa).
+
+## Capítulo 4 programado (2026-12-03) — pendiente de aprobación de la autora
+- Recibidas: hoja de poses 2 de Pérez (`poses/perez2_01..06`: 01 gafas de sol brazos en jarras, 02 gafas brazos cruzados, 03 agachado buscando, 04 a cuatro patas de perfil, 05 señala arriba, 06 celebra), fondo sin lámpara (`cap04/cap04_fondo.webp`) y lámpara encendida/apagada (`objetos/lampara/`, mismo lienzo; `luz_suave.webp` generada por código). Originales en `referencias_oficiales/cap04` y `hojas_poses`.
+- Contenido literal en `lib/lana/contenido/cap04.ts` (04.01–04.05), compuesto por capas; helper compartido en `contenido/composicion.ts`.
+- Interacción nueva `interruptor`: botón «Encender/Apagar la luz» o tocar la lámpara; fundido lento sin destellos; se puede avanzar sin usarla.
+- `extraer-poses.mjs` ahora asigna cada figura a su celda por el centro (no recorta poses que cruzan el borde).
+- 04.05 usa el fondo del cap. 4 con la lámpara encendida, sillón con Tomi, Dra. Lana, Pérez celebrando y la muelita 04 a la derecha de la lámpara (x .725, y .575, w .24), en lugar del mapa. La autora pidió conservar el sillón (2026-12-03): en las escenas del consultorio de un mismo capítulo no deben desaparecer los muebles entre pantallas.
+- Corrección de la autora (2026-12-03): 04.04 debe conservar el sillón con Tomi; sillón y doctora corridos 75 px a la izquierda y Pérez más grande bajo la mesa.
+- Verificado en móvil 375×812: 5 pantallas, interruptor, recompensa y progreso (4 muelitas); tsc, eslint y 5 tests OK. Sin build de producción desde el cap. 1. Nada publicado.
+
+## Capítulo 4 APROBADO por la autora (2026-12-03)
+- Aprobado tras reponer el sillón en 04.04 y 04.05. Siguiente: capítulo 5 «El espejito explorador». Pedido (prompt único + referencias en `para_chatgpt/cap05/`) en `docs/LOTE_I_CAPITULO_5.md`; esperando las 5 imágenes.
+
+## Regla del premio (2026-11-29)
+- La muelita que se recoge al final de cada capítulo debe verse **grande** (ancho ≈ .26 del marco; ventana de cierre 150 px). Cap. 1: x .6, y .46, w .26; cap. 2: x .12, y .38, w .26 (la escondida de la p05 sigue pequeña: w .08).
+
+## Mapa: sin recuadros (2026-11-29)
+- La autora vio la **cuadrícula provisional** (cajas rosas rayadas 3×4) porque su navegador tenía cargada una versión antigua de la página; con una recarga se ven las zonas reales. Además pidió explícitamente **sin cuadrados**: cada objeto del consultorio es el botón de su capítulo. Ahora no hay recuadros; solo el **siguiente capítulo** tiene un halo dorado suave que late, los demás aparecen al pasar el cursor/foco, y las insignias (número, candado, estrella) son más pequeñas. Las zonas rayadas solo aparecen si falta el sprite de Lana o Tomi.
+- Aviso de proceso: no ejecutar `next build` mientras corre `next dev` en la misma carpeta (puede dejar páginas obsoletas).
+
+## Etapas
+1. ✅ Análisis, plan y `ESTADO.md`.
+2. ✅ Esqueleto Next.js 16 + acceso + rutas + progreso local (verificado: tsc, eslint, 5 tests, build, acceso en navegador).
+3. 🟡 Introducción ✅ **completa con arte real (Lote A recibido e integrado 2026-11-27)**. Mapa: código listo con zonas provisionales; faltan Lote B (`consultorio_mapa.webp` aprobado + `dra_lana_mapa.png`) y Lote C (plantillas de Tomi y mamá). Ver `docs/PEDIDO_IMAGENES_ETAPA3.md`.
+   - Lote A integrado: `casa_cerrada`, `casa_abierta` (misma casita, idénticas salvo la puerta), `intro_cofre_fondo` (cofre violeta abierto y vacío) en `public/lana/escenas/` (WebP 1080×1920, q82); `perez_saludo` y `perez_preocupado` en `public/lana/personajes/` (WebP con alfa, recortados con el mismo recuadro 938×1370 y manchas sueltas eliminadas). Originales en `entrega_etapa3/lote_a/` (fuera de Git). Script reutilizable: `scripts/procesar-lote-a.mjs`.
+   - Calibrado: `ZONA_PICAPORTE` (x .595, y .522, w .155, h .088), `CAPA_PEREZ_SALUDO`, `CAPA_PEREZ_PREOCUPADO` y `PEREZ_RELACION` en `lib/lana/contenido/intro.ts`. Diálogo arriba y controles abajo para no tapar personajes ni cofre.
+   - Cofre violeta del Lote A (violeta, bordes y cerradura dorados, muela sonriente en el frente) = **diseño de referencia** para todas las versiones del cofre.
+4. ✅ Capítulo 1: **lector programado y probado con marcadores** (2026-11-29); faltan imágenes p02–p06, muelita 01 y los 6 iconos de emoción. Ver `docs/LOTE_D_CAPITULO_1.md`.
+   - Código: `components/lana/Lector.tsx` (marco 9:16, texto arriba, controles abajo, barra de puntos, atrás/siguiente, deslizar, flechas del teclado, volver al consultorio), contenido literal en `lib/lana/contenido/cap01.ts`, registro `pantallasDe(id)` en `contenido/index.ts`, estilos `app/lector.css`. Los capítulos sin contenido muestran «llegará pronto».
+   - Interacciones nuevas: `revelar` (p03: tocar el cojín cambia a la imagen con Pérez asomando), `eleccion` (p05: 6 emociones, mismo mensaje para todas, no se guarda la elección) y `recompensa` (p06: recoger la muelita, animación y ventana de cierre con «Volver al consultorio» / «Siguiente capítulo» y el secreto de Pérez).
+   - Probado: 6 pantallas en orden, revelado del cojín, mensaje común de emociones, recogida de muelita, progreso (1 muelita, 1 capítulo completado), recarga a mitad de capítulo (vuelve a la pantalla 3) y repetición sin duplicar premio («ya estaba en tu colección»). `cap01_p01.webp` = escena piloto aprobada.
+   - Pendiente de calibrar con imágenes reales: zona del cojín en p03 (`cap01.ts`), posición de la muelita en p06, tamaño de las opciones de emoción.
+   - Decisión narrativa propuesta: mamá fuera de escena en p04–p06 (la autora no la objetó).
+   - **Muelitas (2026-11-29):** hoja `muelitas_hoja` recibida y separada con `scripts/extraer-muelitas.mjs` en `public/lana/objetos/muelita_01..12.webp` (281×301, ~26 KB c/u, transparencia). Ya se usan en la pantalla de recompensa, en el cierre del capítulo y en la colección (las no conseguidas, apagadas). Observaciones: el amarillo es más «mantequilla» que dorado miel (#E7C37C) y la lupa (4) y el espejito (5) se parecen; resolución justa (~280 px de ancho). Se puede regenerar más dorada/alta resolución sin tocar código (mismos nombres).
+   - **Escenas del capítulo:** `cap01_p01` = escena base aprobada. `cap01_p02` (mamá abraza a Tomi preocupado, misma sala y cámara) fue recibida visualmente pero **el archivo no llegó al disco**: pedir que la reenvíen como archivo. Un primer intento de p03 salió mal (cámara y formato distintos, Tomi de espaldas, Pérez diminuto) y otra imagen enviada era la escena base repetida.
+   - **Integradas (2026-11-29):** `cap01_p02` (mamá abraza a Tomi preocupado), `cap01_p03a` (Tomi mira el cojín, mamá recoge bloques) y `objetos/perez_asoma.webp` (1254×964, transparencia limpia). Nota de proceso: las imágenes enviadas mientras Claude trabaja NO se guardan en disco; reenviarlas en un mensaje normal.
+   - **Pantalla 3 (01.03) en dos tiempos:** antes de tocar el cojín se ve «De repente, algo se movió… ¡Pssst! ¡Tomi!» (tarjeta estrecha a la izquierda para dejar libre el sofá); al tocar el cojín —o pulsar «Siguiente»— Pérez sube desde detrás del cojín (recorte en `baseY` .362, x .675, w .22) y el texto pasa a «Dos grandes orejas… ¡Soy yo, el Ratoncito Pérez!… Tomi no podía creer…». El texto es literal del guion, solo repartido.
+   - **Capítulo 1 con todo el arte (2026-11-29):** integrados `cap01_p04` (Pérez en el sofá muestra su bolsito a Tomi), `cap01_p05` (Pérez sentado mirando al lector), `cap01_p06` (cojín levantado y luz dorada) y los 6 iconos de emoción en `public/lana/emociones/` (400 px, ~50 KB c/u; limpiados con `scripts/limpiar-iconos.mjs`, mismo lienzo y escala). Las opciones de emoción son una sola fila de 6 (para no tapar a Pérez); la muelita 01 se coloca sobre la luz dorada (x .62, y .47, w .2); tarjetas estrechas en p03/p04/p06 para dejar libre el sofá.
+   - **Texto del lector rediseñado (2026-11-29, a pedido de la autora: las cajas tapaban personajes):** sin caja; el texto va directo sobre la pared, en navy negrita con halo crema, en **pasos cortos** (`agruparEnPasos`, ≤150 caracteres por paso, sin cortar bloques ni alterar el guion). «Siguiente»/«Atrás» avanzan por pasos y luego por pantallas; en una pantalla con sorpresa (p03) se completan los pasos antes de revelar. Altura del texto ≤27 % (zona segura). La caja de controles de abajo se mantiene (queda sobre la alfombra). Esto vale para todos los capítulos siguientes.
+   - Observaciones de arte: los iconos de emoción incluyen el moño rojo; el rubor de Pérez en p04–p06 es más suave que en los sprites; en p04 Pérez del sofá lleva en el bolsito una muelita que parece de ratón/diente (aceptado). Pantallas de capítulo recibidas: 941×1672.
+   - Verificado en móvil 375×812: recorrido completo p1–p6 con tarjetas dentro de la zona segura, 6 iconos cargados y mensaje común. **Pendiente de revisión visual por la autora** (el panel de vista previa es estrecho): zona táctil del cojín y posición de la muelita.
+   - **Cambio de plan en p03:** Pérez asomando será un sprite aparte `objetos/perez_asoma.png` (PNG transparente, cabeza+orejas+patitas con corte plano abajo) que se animará por código subiendo desde detrás del cojín; ya no se necesita `cap01_p03b`. `cap01_p03a` = edición estricta de la base (misma cámara), Tomi mirando el cojín, sin Pérez. Fallback: usar la escena base en p03.
+5. Capítulos 2–12, de uno en uno. **Siguiente: Lote E** (`docs/LOTE_E_LANA_Y_CONSULTORIO.md`): plantilla v2 de la Dra. Lana, consultorio base nítido y escenas/objetos del cap. 2. Capítulo 1 aprobado por la autora (2026-11-29); tests, tsc, eslint y build OK.
+6. Cofre final, diploma PDF local, kit e imprimibles.
+7. Landing, muestra, legal y configuración comercial.
+8. Pruebas y publicación (solo con autorización).
+
+## Estado técnico de la etapa 2
+- Next.js 16 App Router, React 19, TypeScript estricto, CSS propio (sin Tailwind por ahora), `next/font` (Fredoka + Nunito), Lucide y `sharp` instalados.
+- `proxy.ts` protege `/aventura`, `/consultorio`, `/capitulo/*`, `/familias`. Públicas: `/`, `/entrar`, `/muestra`, `/terminos`, `/privacidad`, `/reembolso`.
+- Acceso (`lib/lana/acceso.ts`): palabra en `LANA_CLAVE`, cookie firmada HMAC con `LANA_COOKIE_SECRET` (independiente), HttpOnly, SameSite Lax, Secure en producción; cambiar la clave invalida cookies previas; falla cerrado si falta configuración; comparación sin tildes/mayúsculas. NO es DRM. Los archivos de `public/` son accesibles por URL: si hace falta protección real de contenido premium, servirlo desde rutas autorizadas.
+- Progreso (`lib/lana/progreso-logica.ts` + `components/lana/almacen-progreso.ts`): localStorage versionado (`lana:doce-muelitas:v1`), validado, tolerante a bloqueo, sin duplicar premios; reglas de desbloqueo (cap. 12 con 11 muelitas). Tests: `npm test` (node --test).
+- Contenido: `lib/lana/contenido/doce-muelitas.ts` tiene los 12 capítulos (metadatos literales del guion). Las pantallas se añaden en etapas 4–5. Zonas del mapa: `null` hasta tener `consultorio_mapa.webp`.
+- Marcadores de imagen pendiente: `components/lana/Marcador.tsx` (rosa rayado, claramente identificado).
+- `.env.local` contiene valores de PRUEBA (no versionado). `.env.example` documenta las variables.
+- `/consultorio` es una lista PROVISIONAL con botones `[dev]` solo en desarrollo.
+- `robots: noindex` activo hasta autorización de publicación.
+
+## Estado técnico de la etapa 3
+- `/aventura` → `components/lana/Intro.tsx`: INTRO.01 (picaporte → puerta que se abre con luz y destellos) → INTRO.02 (Pérez entra y flota; nombre opcional, guardado solo en localStorage) → INTRO.03 (cofre vacío; «¡Comenzar la aventura!» marca `introVista` y va a `/consultorio`). Botón «anterior» en pasos 2 y 3. Textos literales del guion en `lib/lana/contenido/intro.ts`.
+- `/consultorio` → `components/lana/Mapa.tsx`: marco 9:16 sin recortes (`Escena`), 12 hotspots con insignia (número / candado / estrella), siguiente capítulo con pulso, aviso amable si está bloqueado (cap. 12 pide 11 muelitas), contador 0/12, Colección (ventana) y Ajustes (sonido, volumen, narración, reducir movimiento, nombre, reiniciar con confirmación). Botón «Empezar/Continuar». Panel `[solo desarrollo]` para completar capítulos.
+- Imágenes: `lib/lana/recursos.ts` comprueba en el servidor si el archivo existe en `public/lana`; si no, muestra marcador rosa «IMAGEN PENDIENTE». Páginas `force-dynamic` para detectar imágenes nuevas sin recompilar.
+- Zonas del mapa: provisionales (cuadrícula 3×4, borde rosa) hasta tener `consultorio_mapa.webp`. Dra. Lana (hotspot 2) y Tomi (hotspot 8) se añadirán como capas independientes (`dra_lana_mapa.png`, Tomi tras aprobar su plantilla).
+- Movimiento reducido: ajuste propio o preferencia del sistema (`data-motion` en `<html>`, `useReducirMovimiento`).
+- Muelita provisional: SVG (`components/lana/iconos.tsx`); sustituir por `muelita_XX.png` en la etapa 4.
+- Aviso de proceso: la vista previa integrada de Claude quedó atada a la carpeta del otro proyecto; probar con `npx next dev -p 3108` desde esta carpeta y navegar por URL (no usar `preview_start` por nombre).
+
+## Cómo continuar
+`npm run dev` → http://localhost:3000. Verificación completa: `npm run verificar` (tsc + eslint + tests + build).
+Carpeta del proyecto: `...\proyecto claude\consultorio de Lana` (el proyecto «Mi dentista en casa» está en `odontologia interactiva` y es independiente: no tocar).
+
+## Incidente 2026-11-27
+Por error se instaló en `odontologia interactiva` y se sobrescribieron `package.json`, `tsconfig.json`, `.gitignore`, `.env.example` (y se modificaron `package-lock.json` y `node_modules`) del otro proyecto. La autora los restauró desde el historial de OneDrive. No volver a escribir fuera de esta carpeta.

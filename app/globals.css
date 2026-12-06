@@ -1,0 +1,105 @@
+:root {
+  --marino: #173b65;
+  --turquesa: #8fcacb;
+  --crema: #f4ebdd;
+  --rosa: #ddb3a4;
+  --miel: #e7c37c;
+  --lila: #d9cdea;
+  --texto: #173b65;
+  --tarjeta: #fffaf1;
+  --radio: 22px;
+  --fuente-titulo: var(--font-fredoka), "Fredoka", system-ui, sans-serif;
+  --fuente-texto: var(--font-nunito), "Nunito", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: radial-gradient(120% 80% at 50% 0%, #fff6e6 0%, var(--crema) 60%, #ecdcc3 100%);
+  color: var(--texto);
+  font-family: var(--fuente-texto);
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+
+h1, h2, h3 { font-family: var(--fuente-titulo); line-height: 1.15; margin: 0 0 .5em; }
+h1 { font-size: clamp(1.9rem, 7vw, 2.8rem); }
+h2 { font-size: clamp(1.4rem, 5vw, 1.9rem); }
+
+a { color: var(--marino); text-underline-offset: 3px; }
+
+:focus-visible { outline: 4px solid var(--marino); outline-offset: 3px; border-radius: 8px; }
+
+.pagina { width: min(100%, 34rem); margin: 0 auto; padding: 1.25rem 1.1rem 3rem; }
+.pila { display: grid; gap: 1rem; }
+.centrado { text-align: center; }
+.lema { font-style: italic; opacity: .85; }
+
+.tarjeta {
+  background: var(--tarjeta);
+  border: 3px solid var(--turquesa);
+  border-radius: var(--radio);
+  padding: 1.1rem;
+  box-shadow: 0 6px 0 rgba(23, 59, 101, .08);
+}
+
+.boton {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  min-height: 56px; padding: .7rem 1.6rem;
+  border: 0; border-radius: 999px; cursor: pointer;
+  background: var(--marino); color: var(--crema);
+  font: 600 1.15rem var(--fuente-titulo);
+  text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, .18);
+}
+.boton:hover { transform: translateY(-2px); }
+.boton:active { transform: translateY(1px); box-shadow: none; }
+.boton:disabled { opacity: .55; cursor: not-allowed; transform: none; }
+.boton-secundario { background: var(--turquesa); color: var(--marino); }
+.boton-chico { min-height: 44px; padding: .35rem 1rem; font-size: .95rem; }
+
+.form-entrar { display: grid; gap: .75rem; }
+.form-entrar label { font: 600 1.15rem var(--fuente-titulo); }
+.form-entrar input[type="password"] {
+  min-height: 56px; padding: .5rem 1rem; font: inherit;
+  border: 3px solid var(--turquesa); border-radius: 16px; background: #fff; color: var(--marino);
+}
+.ayuda { font-size: .95rem; opacity: .8; margin: 0; }
+.error { color: #8a2b2b; font-weight: 700; margin: 0; }
+
+/* Marcador de imagen pendiente: visible y distinto a propósito. */
+.marcador {
+  display: grid; place-content: center; gap: .3rem; text-align: center; width: 100%;
+  padding: 1rem; border: 4px dashed #b0457a; border-radius: var(--radio);
+  background: repeating-linear-gradient(45deg, #fff0f6, #fff0f6 12px, #ffe3ee 12px, #ffe3ee 24px);
+  color: #7a1f4f; font-size: .95rem;
+}
+.marcador code { font-size: 1rem; word-break: break-all; }
+
+.contador { font: 600 1.3rem var(--fuente-titulo); margin: 0; }
+
+.lista-capitulos { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+.lista-capitulos li {
+  display: grid; gap: .15rem; padding: .7rem 1rem; border-radius: 16px;
+  background: var(--tarjeta); border: 3px solid var(--turquesa);
+}
+.lista-capitulos li[data-estado="bloqueado"] { opacity: .55; border-style: dashed; }
+.lista-capitulos li[data-estado="completo"] { border-color: var(--miel); background: #fff6dc; }
+.lista-capitulos small { opacity: .8; }
+
+.pie { margin-top: 2rem; font-size: .95rem; opacity: .8; }
+
+/* Movimiento reducido: preferencia del sistema o ajuste propio. */
+@media (prefers-reduced-motion: reduce) {
+  html:not([data-motion="normal"]) *, html:not([data-motion="normal"]) *::before, html:not([data-motion="normal"]) *::after {
+    animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important;
+  }
+}
+html[data-motion="reducir"] *, html[data-motion="reducir"] *::before, html[data-motion="reducir"] *::after {
+  animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important;
+}

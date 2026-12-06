@@ -1,0 +1,8 @@
+# Inicio rápido para Claude Code
+Descomprime esta carpeta en el nuevo proyecto. Lee 01, 02, 03, 04 y 05, y revisa el PDF original y referencias. La guía 05 describe Adviento y propone al final una web clínica gratuita: esa propuesta NO es el objetivo actual. Prevalecen 01–04 para el nuevo producto; el PDF es la autoridad del guion. El Markdown 02 es una extracción del PDF, no una reescritura; consultar el original ante dudas.
+
+## Mensaje para pegar en Claude Code
+Vamos a construir El Consultorio de Lana, primera aventura El misterio de las 12 muelitas doradas. Lee todos los documentos y revisa las referencias visuales. Aprovecha la metodología de Adviento, pero crea un proyecto independiente comercial, interactivo, modular y ampliable. Respeta los personajes y el guion. Trabaja por pantallas y capítulos; no me pidas todas las imágenes juntas. Cada vez que necesites una imagen, dame el nombre exacto, formato, dimensiones, composición, personajes, capas, fondo y prompt completo. Yo generaré y entregaré los archivos. Mantén ESTADO.md, valida en móvil y no publiques sin mi autorización. Primero confirma tu comprensión, presenta el plan por etapas, identifica dudas imprescindibles y dime qué recursos necesitas para la primera pantalla. No inventes precios, claves ni enlaces de compra. No modifiques textos educativos sin consultarme.
+
+## Estado de entrega
+Incluye documentación y referencias, no una aplicación programada. Las imágenes son referencias de producción; el kit imprimible, audios y escenas faltantes se producirán progresivamente. El precio, dominio, checkout y palabra mágica se decidirán posteriormente.

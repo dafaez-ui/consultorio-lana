@@ -9,7 +9,7 @@ import type { CapaEscena, Pantalla } from "../tipos";
 const PEREZ_SALUDO: CapaEscena = {
   archivo: "personajes/perez_saludo_v2.webp",
   alt: "El Ratoncito Pérez saluda con una patita.",
-  pos: { x: 0.6, y: 0.205, w: 0.34 },
+  pos: { x: 0.58, y: 0.12, w: 0.3 }, // sobre el césped, a la derecha de los escalones
   relacion: "924 / 1378",
 };
 
@@ -26,7 +26,7 @@ export const cap02: Pantalla[] = [
       { tipo: "narracion", texto: "Frente a Tomi había una puerta turquesa rodeada de flores de lana." },
       { tipo: "dialogo", quien: "perez", texto: "—¿Quieres abrirla conmigo?" },
     ],
-    imagen: { archivo: "escenas/casa_cerrada_v2.webp", alt: "La casita de lana con su puerta turquesa cerrada, rodeada de flores. Pérez sostiene una llavecita dorada." },
+    imagen: { archivo: "escenas/consultorio_exterior_cerrado_v2.webp", alt: "El consultorio de la Dra. Lana por fuera: una clínica de lana con techo lila, un cartel con una muela sonriente y una puerta turquesa cerrada, rodeada de flores. Pérez tiene una llavecita dorada." },
     halo: "claro",
     capas: [PEREZ_SALUDO],
     interaccion: {
@@ -37,10 +37,10 @@ export const cap02: Pantalla[] = [
         {
           id: "llave",
           etiqueta: "Tocar la llave dorada",
-          zona: { x: 0.49, y: 0.62, w: 0.14, h: 0.15 },
-          sprite: { archivo: "objetos/llave_dorada.webp", alt: "Una llave dorada de crochet.", pos: { x: 0.52, y: 0.25, w: 0.09 }, relacion: "607 / 1199" },
+          zona: { x: 0.43, y: 0.7, w: 0.15, h: 0.16 },
+          sprite: { archivo: "objetos/llave_dorada.webp", alt: "Una llave dorada de crochet.", pos: { x: 0.46, y: 0.16, w: 0.09 }, relacion: "607 / 1199" },
         },
-        { id: "puerta", etiqueta: "Tocar la puerta turquesa para abrirla", zona: { x: 0.29, y: 0.34, w: 0.31, h: 0.3 } },
+        { id: "puerta", etiqueta: "Tocar la puerta turquesa para abrirla", zona: { x: 0.24, y: 0.38, w: 0.29, h: 0.27 } },
       ],
     },
   },
@@ -52,7 +52,7 @@ export const cap02: Pantalla[] = [
       { tipo: "dialogo", quien: "tomi", texto: "—¡Guau! —exclamó Tomi." },
       { tipo: "dialogo", quien: "perez", texto: "—¡Bienvenido al Consultorio de Lana! —dijo Pérez." },
     ],
-    imagen: { archivo: "escenas/casa_abierta_v2.webp", alt: "La puerta se abrió y dentro de la casita se ve el consultorio: un sillón turquesa, una lámpara y cajoncitos." },
+    imagen: { archivo: "escenas/consultorio_exterior_abierto_v2.webp", alt: "La puerta turquesa se abrió y dentro del consultorio se ve un sillón turquesa, una lámpara y cajoncitos." },
     halo: "claro",
     capas: [PEREZ_SALUDO],
     interaccion: { tipo: "avanzar" },

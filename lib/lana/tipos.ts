@@ -105,6 +105,8 @@ export type Interaccion =
   | { tipo: "interruptor"; apagada: CapaEscena; encendida: CapaEscena; luz: CapaEscena }
   /** «Experimenta tú mismo»: botones que muestran un efecto (con fundido suave) desde la herramienta. Es opcional. */
   | { tipo: "efectos"; opciones: { id: string; etiqueta: string; texto: string; efecto: CapaEscena }[] }
+  /** Vaso que se vacía: cada toque (o mantener pulsado) pasa al siguiente nivel del agua. `niveles` van de lleno a vacío; el aspirador va encima. Es opcional. */
+  | { tipo: "vaciar"; niveles: CapaEscena[]; aspirador: CapaEscena; etiqueta: string }
   /** Última pantalla del capítulo: recoger la muelita (se entrega por completar, no por acertar). */
   | { tipo: "recompensa"; sprite: ImagenRef; pos: CapaPos; etiqueta: string };
 

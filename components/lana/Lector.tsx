@@ -79,7 +79,7 @@ export function Lector({
   const inter = pantalla.interaccion;
   const hecha = hechas[pantalla.id];
   const esUltima = indice === total - 1;
-  const marca = inter.tipo === "efectos" ? false : !!hecha;
+  const marca = inter.tipo === "efectos" || inter.tipo === "vaciar" ? false : !!hecha;
   const claveTexto = `${pantalla.id}-${marca ? "b" : "a"}`;
   const listaTexto = inter.tipo === "revelar" && hecha && inter.bloquesDespues ? inter.bloquesDespues : pantalla.bloques;
   const pasosTexto = agruparEnPasos(listaTexto);
@@ -124,6 +124,24 @@ export function Lector({
     setAvisoSillon(null);
     setHechas((h) => ({ ...h, [pantalla.id]: `${a},${r}` }));
   }
+
+  const nivelAgua = inter.tipo === "vaciar" ? Math.min(Number(hecha) || 0, inter.niveles.length - 1) : 0;
+  const repetir = useRef<number | null>(null);
+  function bajarAgua() {
+    if (inter.tipo !== "vaciar") return;
+    const ultimo = inter.niveles.length - 1;
+    setHechas((h) => ({ ...h, [pantalla.id]: String(Math.min((Number(h[pantalla.id]) || 0) + 1, ultimo)) }));
+  }
+  function empezarAspirar() {
+    bajarAgua();
+    if (repetir.current !== null) window.clearInterval(repetir.current);
+    repetir.current = window.setInterval(bajarAgua, 900);
+  }
+  function pararAspirar() {
+    if (repetir.current !== null) window.clearInterval(repetir.current);
+    repetir.current = null;
+  }
+  useEffect(() => pararAspirar, []);
 
   const luzEncendida = inter.tipo === "interruptor" && hecha === "si";
   const alternarLuz = () => setHechas((h) => ({ ...h, [pantalla.id]: h[pantalla.id] === "si" ? "no" : "si" }));
@@ -222,6 +240,13 @@ export function Lector({
         ) : null}
 
         {pantalla.capas?.map((c) => capaFija(c))}
+
+        {inter.tipo === "vaciar" ? (
+          <>
+            {inter.niveles.map((c, i) => capaFija(c, `capa-mapa capa-luz${i === nivelAgua ? " capa-luz-on" : ""}`))}
+            {capaFija(inter.aspirador)}
+          </>
+        ) : null}
 
         {inter.tipo === "efectos"
           ? inter.opciones.map((o) => capaFija(o.efecto, `capa-mapa capa-luz${hecha === o.id ? " capa-luz-on" : ""}`))
@@ -382,6 +407,30 @@ export function Lector({
                 </button>
               ))}
             </div>
+          ) : null}
+          {inter.tipo === "vaciar" ? (
+            <>
+              <p className="aviso-sillon" role="status" aria-live="polite">
+                {nivelAgua >= inter.niveles.length - 1 ? "¡El vaso quedó vacío!" : "Toca o mantén pulsado para vaciar el vasito."}
+              </p>
+              <button
+                type="button"
+                className="boton boton-secundario boton-interruptor"
+                onPointerDown={empezarAspirar}
+                onPointerUp={pararAspirar}
+                onPointerLeave={pararAspirar}
+                onPointerCancel={pararAspirar}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    if (!e.repeat) bajarAgua();
+                  }
+                }}
+                disabled={nivelAgua >= inter.niveles.length - 1}
+              >
+                {inter.etiqueta}
+              </button>
+            </>
           ) : null}
           {inter.tipo === "efectos" ? (
             <>

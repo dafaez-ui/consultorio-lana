@@ -213,3 +213,10 @@ Por error se instaló en `odontologia interactiva` y se sobrescribieron `package
 - 06.04: `cap06/cap06_fondo.webp` + `jeringa_triple.webp`. 06.06: `gota_grande.webp` + `muelita_06.webp`.
 - Imágenes recibidas y no usadas: `perez3_02/04/06`, `lana3_04..06` (5 y 6 cruzan la cara), segundo fondo alternativo.
 - Pérez ya está en 02.05 (perez2_05). Pendiente: 03.03 definitivo (opcional).
+
+## Equipo dental completo y poses de Lana 4 (2026-12-07)
+- La autora notó que al equipo le faltaba la **platina** (bandeja con mangueras de jeringa, turbina y micromotor) y que el **eyector va a la izquierda del paciente, junto a la salivadera**, no en la platina.
+- Recibidas y recortadas: `objetos/equipo/platina.webp` (1099×967; brazo blanco + bandeja + 3 piezas con mangueras propias; la jeringa es la oficial, tubito largo) y `objetos/equipo/salivadera.webp` (517×1438; columna con pila, grifo, vasito y 2 mangueras de aspiración con punta blanca y anillo turquesa/amarillo; abajo las mangueras terminan en «J» colgando: recortar o tapar al componer). Originales en `referencias_oficiales/equipo_dental/` (incluye la primera platina con mangueras unidas, descartada).
+- La hoja de Lana con eyector en la mano (manguera cortada colgando) se descartó: parecía una soga. Lana ya no sostiene el eyector; en el cap. 7 el aspirador va aparte en primer plano.
+- Hoja `hoja_lana_poses_4b` (manos libres) → `poses/lana4_01..06` (alto ~495–503 px): 01 señala a la izquierda, 02 señala a la derecha, 03 presenta con las dos manos, 04 inclinada mirando, 05 pensando con la mano en el mentón, 06 manos juntas. Mismo diseño oficial que lana_05 y lana3 (pelo grueso, escote en V, bolsillos).
+- Pendiente: componer platina y salivadera en el consultorio (cap04_fondo y mapa), imágenes 2–5 del Lote K y programar el cap. 7.

@@ -135,6 +135,10 @@ Prevalecen 01–04; la guía 05 (Adviento) es solo metodología (su propuesta de
 - La autora notó que la Dra. Lana no cambiaba de pose en todo el capítulo de la luz. Ahora: 04.01 de perfil señalando (`lana_02`), 04.02 riendo con la mano en la boca (`lana_04`), 04.03 mano abierta ofreciendo el interruptor (`lana_05`), 04.04 manos juntas explicando (`lana_03`, corrida a la izquierda), 04.05 de frente y contenta (`lana_01`). Misma altura (455 px) y mismos pies (base y 1110) en todas. Pendiente de aprobación de la autora.
 - Revisión de los caps. 2 y 3 (2026-12-07): el cap. 2 ya varía (las imágenes 02.03 y 02.04 traen poses distintas; en 02.05–02.06 no aparece). Cap. 3: 03.03 no mostraba a la doctora aunque habla («¡Ahora te toca a ti!»): se añadió `lana_05` a la izquierda del sillón; 03.05 pasó a `lana_03` (manos juntas) para no repetir. Idea pendiente: en 02.05 habla Pérez y tampoco aparece.
 
+## Capítulo 6: pedido listo (2026-12-07)
+- Pedido de 5 imágenes en `docs/LOTE_J_CAPITULO_6.md` (hoja de Lana con la jeringa triple, jeringa aislada, hoja de Pérez con paraguas/bigotes al viento, efectos de aire/agua/gotita y fondo de primer plano). Todo por poses sueltas sobre verde + composición por código. Esperando las imágenes de la autora.
+- Próxima tanda de retoques: en 02.05 habla Pérez («¿Puedes encontrar un cepillo, un espejo y una pequeña muelita?») y no aparece en pantalla; añadir una pose de Pérez (`perez2_05` señalando arriba, o similar) sobre `consultorio_mapa`.
+
 ## Regla del premio (2026-11-29)
 - La muelita que se recoge al final de cada capítulo debe verse **grande** (ancho ≈ .26 del marco; ventana de cierre 150 px). Cap. 1: x .6, y .46, w .26; cap. 2: x .12, y .38, w .26 (la escondida de la p05 sigue pequeña: w .08).
 

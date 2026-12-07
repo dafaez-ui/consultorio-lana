@@ -4,6 +4,7 @@ import { cap02 } from "./cap02";
 import { cap03 } from "./cap03";
 import { cap04 } from "./cap04";
 import { cap05 } from "./cap05";
+import { cap06 } from "./cap06";
 import { doceMuelitas } from "./doce-muelitas";
 
 /** Registro de aventuras. Futuras aventuras independientes se añaden aquí. */
@@ -24,6 +25,7 @@ const pantallas: Record<number, Pantalla[]> = {
   3: cap03,
   4: cap04,
   5: cap05,
+  6: cap06,
 };
 
 export function pantallasDe(id: number): Pantalla[] | null {
@@ -42,6 +44,7 @@ export function rutasDe(lista: Pantalla[]): string[] {
       if (i.asoma) rutas.add(i.asoma.sprite.archivo);
     }
     if (i.tipo === "interruptor") for (const c of [i.apagada, i.encendida, i.luz]) rutas.add(c.archivo);
+    if (i.tipo === "efectos") for (const o of i.opciones) rutas.add(o.efecto.archivo);
     if (i.tipo === "recompensa") rutas.add(i.sprite.archivo);
     if (i.tipo === "sillon") for (const c of Object.values(i.capas)) rutas.add(c.archivo);
     if (i.tipo === "buscar") for (const o of i.objetos) if (o.sprite) rutas.add(o.sprite.archivo);

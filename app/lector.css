@@ -93,6 +93,8 @@
 /* Lámpara con interruptor (capítulo 4): fundido lento, sin destellos. */
 .capa-luz { opacity: 0; transition: opacity .9s ease; }
 .capa-luz-on { opacity: 1; }
+.botones-efectos { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+.botones-efectos .boton-sillon[aria-pressed="true"] { background: var(--marino); color: #fff; border-color: var(--marino); }
 .boton-interruptor { display: flex; align-items: center; justify-content: center; gap: .5rem; width: 100%; }
 
 /* Texto claro sobre fondos oscuros (cielo nocturno del viaje espacial). */

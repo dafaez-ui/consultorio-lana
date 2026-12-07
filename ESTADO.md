@@ -205,3 +205,11 @@ Carpeta del proyecto: `...\proyecto claude\consultorio de Lana` (el proyecto «M
 
 ## Incidente 2026-11-27
 Por error se instaló en `odontologia interactiva` y se sobrescribieron `package.json`, `tsconfig.json`, `.gitignore`, `.env.example` (y se modificaron `package-lock.json` y `node_modules`) del otro proyecto. La autora los restauró desde el historial de OneDrive. No volver a escribir fuera de esta carpeta.
+
+## Capítulo 6 «Viento y gotitas» (programado)
+- `lib/lana/contenido/cap06.ts` (6 pantallas, textos literales del guion). Registrado en `contenido/index.ts`.
+- Nueva interacción `efectos` (tipos.ts, Lector.tsx, `.botones-efectos` en lector.css): en 06.04 tres botones (Aire / Agua / Los dos) funden el efecto que sale de la punta de la jeringa. Es opcional; se puede avanzar sin tocarla.
+- 06.01–06.03 y 06.05: consultorio del cap. 4 + poses `lana3_01/02/03` y `perez3_01/03/05`; efectos colocados por la punta de `lana3_02` (60+317, 655+153).
+- 06.04: `cap06/cap06_fondo.webp` + `jeringa_triple.webp`. 06.06: `gota_grande.webp` + `muelita_06.webp`.
+- Imágenes recibidas y no usadas: `perez3_02/04/06`, `lana3_04..06` (5 y 6 cruzan la cara), segundo fondo alternativo.
+- Pendiente: Pérez en 02.05; 03.03 definitivo (opcional).

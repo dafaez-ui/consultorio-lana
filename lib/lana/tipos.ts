@@ -103,6 +103,8 @@ export type Interaccion =
   | { tipo: "animacion" }
   /** Lámpara que el niño enciende y apaga (fundido suave, sin destellos). Las capas comparten posición. */
   | { tipo: "interruptor"; apagada: CapaEscena; encendida: CapaEscena; luz: CapaEscena }
+  /** «Experimenta tú mismo»: botones que muestran un efecto (con fundido suave) desde la herramienta. Es opcional. */
+  | { tipo: "efectos"; opciones: { id: string; etiqueta: string; texto: string; efecto: CapaEscena }[] }
   /** Última pantalla del capítulo: recoger la muelita (se entrega por completar, no por acertar). */
   | { tipo: "recompensa"; sprite: ImagenRef; pos: CapaPos; etiqueta: string };
 

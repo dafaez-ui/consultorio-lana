@@ -79,7 +79,8 @@ export function Lector({
   const inter = pantalla.interaccion;
   const hecha = hechas[pantalla.id];
   const esUltima = indice === total - 1;
-  const claveTexto = `${pantalla.id}-${hecha ? "b" : "a"}`;
+  const marca = inter.tipo === "efectos" ? false : !!hecha;
+  const claveTexto = `${pantalla.id}-${marca ? "b" : "a"}`;
   const listaTexto = inter.tipo === "revelar" && hecha && inter.bloquesDespues ? inter.bloquesDespues : pantalla.bloques;
   const pasosTexto = agruparEnPasos(listaTexto);
   const paso = Math.min(pasos[claveTexto] ?? 0, pasosTexto.length - 1);
@@ -205,7 +206,7 @@ export function Lector({
     <Escena etiqueta={`Capítulo ${capitulo.id}: ${capitulo.titulo}`}>
       <div className="lector-toques" onTouchStart={alTocarInicio} onTouchEnd={alTocarFin}>
         <ImagenEscena
-          key={`${pantalla.id}-${hecha ? "b" : "a"}`}
+          key={`${pantalla.id}-${marca ? "b" : "a"}`}
           archivo={imagenActual.archivo}
           alt={imagenActual.alt}
           existe={existe[imagenActual.archivo]}
@@ -221,6 +222,10 @@ export function Lector({
         ) : null}
 
         {pantalla.capas?.map((c) => capaFija(c))}
+
+        {inter.tipo === "efectos"
+          ? inter.opciones.map((o) => capaFija(o.efecto, `capa-mapa capa-luz${hecha === o.id ? " capa-luz-on" : ""}`))
+          : null}
 
         {inter.tipo === "interruptor" ? (
           <>
@@ -377,6 +382,20 @@ export function Lector({
                 </button>
               ))}
             </div>
+          ) : null}
+          {inter.tipo === "efectos" ? (
+            <>
+              <p className="aviso-sillon" role="status" aria-live="polite">
+                {inter.opciones.find((o) => o.id === hecha)?.texto ?? "Prueba los botones. No hay forma de equivocarse."}
+              </p>
+              <div className="botones-efectos" role="group" aria-label="Elige qué lanza la herramienta">
+                {inter.opciones.map((o) => (
+                  <button key={o.id} type="button" className="boton-sillon" aria-pressed={hecha === o.id} onClick={() => setHechas((h) => ({ ...h, [pantalla.id]: o.id }))}>
+                    <span>{o.etiqueta}</span>
+                  </button>
+                ))}
+              </div>
+            </>
           ) : null}
           {inter.tipo === "interruptor" ? (
             <button type="button" className="boton boton-secundario boton-interruptor" aria-pressed={luzEncendida} onClick={alternarLuz}>

@@ -121,6 +121,12 @@ Prevalecen 01–04; la guía 05 (Adviento) es solo metodología (su propuesta de
 - Cap. 2 (02.01 y 02.02) usa estas dos imágenes; recalibrados: Pérez sobre el césped (x .58, y .12, w .3), llave (sprite x .46, y .16; zona x .43, y .7), puerta (zona x .24, y .38, w .29, h .27). `casa_cerrada_v2` / `casa_abierta_perez_v2` quedan solo para la intro; `casa_abierta_v2` (consultorio en la casita de Pérez) ya no se usa.
 - Observación: el texto de 02.01 y 02.02 pasa por encima del cartel de la muela (se lee con el halo claro).
 
+## Capítulo 5 programado (2026-12-07) — pendiente de aprobación de la autora
+- Contenido literal en `lib/lana/contenido/cap05.ts` (05.01–05.05), registrado en `contenido/index.ts`. 05.01 y 05.02: consultorio del cap. 4 (fondo + lámpara apagada + sillón con Tomi + botones; no desaparecen muebles), doctora con `lana2_01` (espejo en alto) y Pérez con `cap05/perez_espejo.webp` (Pérez+espejo en una sola imagen, w 250 px, pies en y 1100). 05.03: `cap05_p03`. 05.04: `cap05_p04` con 3 zonas táctiles (muelas del fondo a la izquierda, a la derecha y el fondo de arriba/paladar, con `buscar`; se puede avanzar sin tocarlas). 05.05: misma imagen con la muelita 05 grande sobre la lengua (x .37, y .27, w .26).
+- No se implementó «arrastrar el espejo» (el guion permite «o tocar tres zonas»); `espejo_dental.webp` y `lana2_02..06` quedan sin usar por ahora.
+- Verificado en móvil 375×812: 5 pantallas, 3 zonas, recompensa, progreso con 5 muelitas; tsc, eslint, 6 tests y build OK.
+- Siguiente: capítulo 6 «Viento y gotitas» (jeringa triple). Falta redactar su pedido de imágenes (`docs/LOTE_J_CAPITULO_6.md`).
+
 ## Regla del premio (2026-11-29)
 - La muelita que se recoge al final de cada capítulo debe verse **grande** (ancho ≈ .26 del marco; ventana de cierre 150 px). Cap. 1: x .6, y .46, w .26; cap. 2: x .12, y .38, w .26 (la escondida de la p05 sigue pequeña: w .08).
 

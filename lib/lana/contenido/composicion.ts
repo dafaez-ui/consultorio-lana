@@ -16,3 +16,6 @@ export const BOTONES = [
   capa("objetos/boton_amarillo.webp", "Un botón amarillo del reposabrazos.", 350, 857, 15, 15),
   capa("objetos/boton_lila.webp", "Un botón lila del reposabrazos.", 369, 860, 15, 15),
 ];
+
+/** Platina (bandeja con las mangueras de jeringa, turbina y micromotor): a la derecha del paciente; su brazo toca el respaldo del sillón. */
+export const PLATINA = capa("objetos/equipo/platina.webp", "La platina de lana: una bandeja con tres mangueras de las que cuelgan la jeringa, la turbina y el micromotor.", 585, 690, 330, 290);

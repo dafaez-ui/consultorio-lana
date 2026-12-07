@@ -1,5 +1,5 @@
 import type { CapaEscena, Pantalla } from "../tipos";
-import { BOTONES, SILLON_CON_TOMI, W, capa } from "./composicion";
+import { BOTONES, PLATINA, SILLON_CON_TOMI, W, capa } from "./composicion";
 
 /**
  * Capítulo 4 · «Una estrella sobre mi cabeza» · Acceso: Lámpara · Recompensa: Descubrimientos.
@@ -39,7 +39,7 @@ export const cap04: Pantalla[] = [
       { tipo: "dialogo", quien: "lana", texto: "—Casi —respondió la Dra. Lana—. Es una luz que me ayuda a ver tus dientes." },
     ],
     imagen: FONDO,
-    capas: [APAGADA, SILLON_CON_TOMI, ...BOTONES, LANA_SENALA],
+    capas: [APAGADA, PLATINA, SILLON_CON_TOMI, ...BOTONES, LANA_SENALA],
     interaccion: { tipo: "avanzar" },
   },
   {
@@ -51,7 +51,7 @@ export const cap04: Pantalla[] = [
       { tipo: "narracion", texto: "Tomi soltó una carcajada." },
     ],
     imagen: FONDO,
-    capas: [ENCENDIDA, SILLON_CON_TOMI, ...BOTONES, LANA_RIE, LUZ, capa("poses/perez2_01.webp", "Pérez, con gafas de sol y las manos en la cintura, posa muy contento.", 610, 960, 100, 136)],
+    capas: [ENCENDIDA, PLATINA, SILLON_CON_TOMI, ...BOTONES, LANA_RIE, LUZ, capa("poses/perez2_01.webp", "Pérez, con gafas de sol y las manos en la cintura, posa muy contento.", 610, 960, 100, 136)],
     interaccion: { tipo: "avanzar" },
   },
   {
@@ -59,7 +59,7 @@ export const cap04: Pantalla[] = [
     titulo: "Juguemos con la luz",
     bloques: [{ tipo: "dialogo", quien: "lana", texto: "—¿Quieres probar el interruptor?" }],
     imagen: FONDO,
-    capas: [SILLON_CON_TOMI, ...BOTONES, LANA],
+    capas: [PLATINA, SILLON_CON_TOMI, ...BOTONES, LANA],
     interaccion: { tipo: "interruptor", apagada: APAGADA, encendida: ENCENDIDA, luz: LUZ },
   },
   {
@@ -73,6 +73,7 @@ export const cap04: Pantalla[] = [
     imagen: FONDO,
     capas: [
       ENCENDIDA,
+      corrida(PLATINA),
       corrida(SILLON_CON_TOMI),
       ...BOTONES.map(corrida),
       LANA_EXPLICA,
@@ -88,7 +89,7 @@ export const cap04: Pantalla[] = [
       { tipo: "dialogo", quien: "perez", texto: "—¡La encontramos!" },
     ],
     imagen: FONDO,
-    capas: [ENCENDIDA, SILLON_CON_TOMI, ...BOTONES, LANA_CONTENTA, capa("poses/perez2_06.webp", "Pérez celebra con los brazos en alto.", 610, 935, 115, 155)],
+    capas: [ENCENDIDA, PLATINA, SILLON_CON_TOMI, ...BOTONES, LANA_CONTENTA, capa("poses/perez2_06.webp", "Pérez celebra con los brazos en alto.", 610, 935, 115, 155)],
     interaccion: {
       tipo: "recompensa",
       etiqueta: "Tocar la muelita dorada para recogerla",

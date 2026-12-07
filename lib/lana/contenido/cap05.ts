@@ -1,5 +1,5 @@
 import type { Pantalla } from "../tipos";
-import { BOTONES, SILLON_CON_TOMI, capa } from "./composicion";
+import { BOTONES, PLATINA, SILLON_CON_TOMI, capa } from "./composicion";
 
 /**
  * Capítulo 5 · «El espejito explorador» · Acceso: Espejo dental · Recompensa: Exploración.
@@ -26,7 +26,7 @@ export const cap05: Pantalla[] = [
       { tipo: "dialogo", quien: "lana", texto: "—Para mirar tus dientes desde diferentes lugares." },
     ],
     imagen: FONDO,
-    capas: [LAMPARA, SILLON_CON_TOMI, ...BOTONES, LANA_ESPEJO],
+    capas: [LAMPARA, PLATINA, SILLON_CON_TOMI, ...BOTONES, LANA_ESPEJO],
     interaccion: { tipo: "avanzar" },
   },
   {
@@ -40,6 +40,7 @@ export const cap05: Pantalla[] = [
     imagen: FONDO,
     capas: [
       LAMPARA,
+      PLATINA,
       SILLON_CON_TOMI,
       ...BOTONES,
       LANA_CALMA,

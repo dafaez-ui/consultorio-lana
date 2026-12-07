@@ -1,5 +1,5 @@
 import type { Pantalla } from "../tipos";
-import { BOTONES, capa } from "./composicion";
+import { BOTONES, PLATINA, capa } from "./composicion";
 
 /**
  * Capítulo 7 · «El señor Elefante» · Acceso: Aspirador · Recompensa: Tranquilidad.
@@ -10,7 +10,7 @@ import { BOTONES, capa } from "./composicion";
 const FONDO = { archivo: "cap04/cap04_fondo.webp", alt: "El consultorio de la Dra. Lana, con la encimera, la alfombra redonda y el carrito con los instrumentos." };
 const FONDO_MESA = { archivo: "cap06/cap06_fondo.webp", alt: "Una pared crema tejida y una mesa de lana turquesa, en primer plano." };
 const LAMPARA = capa("objetos/lampara/lampara_apagada.webp", "La lámpara dental de lana, apagada, apoyada en la encimera.", 405, 404, 305, 341);
-const SALIVADERA = capa("objetos/equipo/salivadera.webp", "La salivadera de lana, con su grifito, un vasito y dos mangueras de aspiración colgando de sus ganchos.", 8, 736, 140, 389);
+const SALIVADERA = capa("objetos/equipo/salivadera.webp", "La salivadera de lana, con su grifito, un vasito y dos mangueras de aspiración colgando de sus ganchos.", 38, 736, 140, 389);
 
 /** Tomi sentado en el sillón con distintos gestos (misma cámara y misma posición que `sillon_con_tomi`). */
 const tomi = (n: number, alt: string) => capa(`objetos/sillon/sillon7_0${n}.webp`, alt, 348, 685, 251, 368);
@@ -20,8 +20,8 @@ const TOMI_ESCUCHA = tomi(2, "Tomi, sentado en el sillón, se lleva una mano a l
 
 /** Doctora (alto 455, pies en y 1110): se calcula el ancho por la proporción de cada pose. */
 const lana = (n: number, w: number, h: number, left: number, alt: string) => capa(`poses/lana4_0${n}.webp`, alt, left, 655, Math.round((w * 455) / h), 455);
-const LANA_SENALA = lana(1, 271, 495, 150, "La Dra. Lana sonríe y señala con la mano abierta hacia la salivadera, a su izquierda.");
-const LANA_JUNTAS = lana(6, 204, 502, 140, "La Dra. Lana sonríe con las manos juntas, tranquila.");
+const LANA_SENALA = lana(1, 271, 495, 185, "La Dra. Lana sonríe y señala con la mano abierta hacia la salivadera, a su izquierda.");
+const LANA_JUNTAS = lana(6, 204, 502, 160, "La Dra. Lana sonríe con las manos juntas, tranquila.");
 
 /** Pérez a la altura del suelo del consultorio (alto ≈ 195). */
 const perezC = (n: number, w: number, h: number, left: number, top: number, alt: string, alto = 195) =>
@@ -50,7 +50,7 @@ export const cap07: Pantalla[] = [
       { tipo: "dialogo", quien: "perez", texto: "—¡Espero que no! ¡No cabría por la puerta!" },
     ],
     imagen: FONDO,
-    capas: [LAMPARA, SALIVADERA, TOMI_SORPRENDIDO, ...BOTONES, perezC(1, 244, 476, 640, 915, "Pérez, con las orejas levantadas y erguidas por la sorpresa.")],
+    capas: [LAMPARA, SALIVADERA, PLATINA, TOMI_SORPRENDIDO, ...BOTONES, perezC(1, 244, 476, 640, 915, "Pérez, con las orejas levantadas y erguidas por la sorpresa.")],
     interaccion: { tipo: "avanzar" },
   },
   {
@@ -62,7 +62,7 @@ export const cap07: Pantalla[] = [
       { tipo: "dialogo", quien: "tomi", texto: "—¡Tiene una trompa como un elefante! —dijo Tomi." },
     ],
     imagen: FONDO,
-    capas: [LAMPARA, SALIVADERA, TOMI_RIE, ...BOTONES, LANA_SENALA],
+    capas: [LAMPARA, SALIVADERA, PLATINA, TOMI_RIE, ...BOTONES, LANA_SENALA],
     interaccion: { tipo: "avanzar" },
   },
   {
@@ -93,7 +93,7 @@ export const cap07: Pantalla[] = [
       { tipo: "dialogo", quien: "lana", texto: "—Y puedes pedirme que te lo muestre otra vez si lo necesitas." },
     ],
     imagen: FONDO,
-    capas: [LAMPARA, SALIVADERA, TOMI_ESCUCHA, ...BOTONES, LANA_JUNTAS, perezC(3, 278, 462, 625, 915, "Pérez señala hacia arriba, como si acabara de entender.")],
+    capas: [LAMPARA, SALIVADERA, PLATINA, TOMI_ESCUCHA, ...BOTONES, LANA_JUNTAS, perezC(3, 278, 462, 625, 915, "Pérez señala hacia arriba, como si acabara de entender.")],
     interaccion: { tipo: "avanzar" },
   },
   {

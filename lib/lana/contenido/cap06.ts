@@ -1,5 +1,5 @@
 import type { CapaEscena, Pantalla } from "../tipos";
-import { BOTONES, SILLON_CON_TOMI, capa } from "./composicion";
+import { BOTONES, PLATINA, SILLON_CON_TOMI, capa } from "./composicion";
 
 /**
  * Capítulo 6 · «Viento y gotitas» · Acceso: Jeringa triple · Recompensa: Sensaciones.
@@ -26,7 +26,7 @@ const AIRE = () => efecto("objetos/jeringa/efecto_aire.webp", "Una ráfaga suave
 const AGUA = () => efecto("objetos/jeringa/efecto_agua.webp", "Un chorrito de agua que sale de la herramienta.", [692, 300, 98], 0.3);
 const AIRE_AGUA = () => efecto("objetos/jeringa/efecto_aire_agua.webp", "Aire y agua saliendo juntos de la herramienta.", [709, 390, 211], 0.3);
 
-const base = [LAMPARA, SILLON_CON_TOMI, ...BOTONES];
+const base = [LAMPARA, PLATINA, SILLON_CON_TOMI, ...BOTONES];
 const perez = (n: number, alt: string, left: number, top: number, w: number, h: number) => capa(`poses/perez3_0${n}.webp`, alt, left, top, w, h);
 
 // Jeringa triple de la escena 06.04 (pantalla propia)

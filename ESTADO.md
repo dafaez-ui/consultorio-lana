@@ -127,6 +127,10 @@ Prevalecen 01–04; la guía 05 (Adviento) es solo metodología (su propuesta de
 - Verificado en móvil 375×812: 5 pantallas, 3 zonas, recompensa, progreso con 5 muelitas; tsc, eslint, 6 tests y build OK.
 - Siguiente: capítulo 6 «Viento y gotitas» (jeringa triple). Falta redactar su pedido de imágenes (`docs/LOTE_J_CAPITULO_6.md`).
 
+## Notas de Vercel (2026-12-07)
+- Proyecto `consultorio-lana` (equipo `dafaez`). Variables `LANA_CLAVE` y `LANA_COOKIE_SECRET` en **Production y Preview** (las ramas de trabajo se despliegan como Preview; sin `LANA_CLAVE` en Preview nadie puede entrar). La palabra es secreta y solo la autora puede reescribirla.
+- La dirección fija de la rama es `consultorio-lana-git-claude-keen-planck-p9kaky-dafaez.vercel.app` y apunta al último despliegue de esa rama. Cuidado: «Redeploy» de un despliegue viejo crea un despliegue nuevo con el código viejo y pisa esa dirección. Para actualizar, basta con subir un commit nuevo.
+
 ## Regla del premio (2026-11-29)
 - La muelita que se recoge al final de cada capítulo debe verse **grande** (ancho ≈ .26 del marco; ventana de cierre 150 px). Cap. 1: x .6, y .46, w .26; cap. 2: x .12, y .38, w .26 (la escondida de la p05 sigue pequeña: w .08).
 

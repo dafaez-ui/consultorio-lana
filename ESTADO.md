@@ -139,6 +139,10 @@ Prevalecen 01–04; la guía 05 (Adviento) es solo metodología (su propuesta de
 - Pedido de 5 imágenes en `docs/LOTE_J_CAPITULO_6.md` (hoja de Lana con la jeringa triple, jeringa aislada, hoja de Pérez con paraguas/bigotes al viento, efectos de aire/agua/gotita y fondo de primer plano). Todo por poses sueltas sobre verde + composición por código. Esperando las imágenes de la autora.
 - Próxima tanda de retoques: en 02.05 habla Pérez («¿Puedes encontrar un cepillo, un espejo y una pequeña muelita?») y no aparece en pantalla; añadir una pose de Pérez (`perez2_05` señalando arriba, o similar) sobre `consultorio_mapa`.
 
+## Cap. 3, pantalla 03.03 con personajes (2026-12-07)
+- La autora notó que en «Tú eres el piloto» el sillón estaba vacío y no aparecían Tomi ni Pérez. El sillón interactivo se mueve por piezas (base, asiento, respaldo) y `sillon_con_tomi` es una sola pieza que no se puede separar, así que Tomi no puede quedar sentado. Solución provisional: Tomi se baja y mira de pie a la derecha (`tomi_01`, 147×296 px) y Pérez con casco sigue en la encimera (`perez_02`, igual que en 03.02).
+- Solución definitiva (si la autora la quiere): pedir a ChatGPT las piezas del sillón con Tomi sentado ya separadas (base, asiento+piernas, respaldo+torso+cabeza) sobre verde, mismo lienzo, para que Tomi suba y se recline con el sillón.
+
 ## Regla del premio (2026-11-29)
 - La muelita que se recoge al final de cada capítulo debe verse **grande** (ancho ≈ .26 del marco; ventana de cierre 150 px). Cap. 1: x .6, y .46, w .26; cap. 2: x .12, y .38, w .26 (la escondida de la p05 sigue pequeña: w .08).
 

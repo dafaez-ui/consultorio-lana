@@ -46,8 +46,13 @@ export const cap03: Pantalla[] = [
     titulo: "Tú eres el piloto",
     bloques: [{ tipo: "dialogo", quien: "lana", texto: "—¡Ahora te toca a ti! Prueba los botones del sillón." }],
     imagen: FONDO,
-    // La doctora invita a Tomi con la mano abierta (a la izquierda del sillón, para no tapar los botones).
-    capas: [capa("poses/lana_05.webp", "La Dra. Lana invita a Tomi a probar los botones, con una mano abierta.", 70, 655, 231, 455)],
+    // La doctora invita al lector; Tomi se baja del sillón para mirar y Pérez sigue sobre la encimera.
+    // El sillón se mueve por piezas (base, asiento, respaldo), por eso Tomi no puede quedar sentado.
+    capas: [
+      capa("poses/lana_05.webp", "La Dra. Lana invita a probar los botones, con una mano abierta.", 70, 655, 231, 455),
+      capa("poses/tomi_01.webp", "Tomi, de pie junto al sillón, mira contento.", 705, 814, 147, 296),
+      capa("poses/perez_02.webp", "Pérez, con casco de astronauta, levanta un puño de pie sobre la encimera.", 585, 632, 93, 128),
+    ],
     interaccion: {
       tipo: "sillon",
       caja: { x: 300 / W, y: 650 / H, w: 374 / W, h: 404 / H },

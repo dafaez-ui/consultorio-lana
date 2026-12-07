@@ -112,6 +112,10 @@ Prevalecen 01–04; la guía 05 (Adviento) es solo metodología (su propuesta de
 - Pedido de la autora: al entrar por primera vez al consultorio debe decir qué hacer. Tarjeta «¡Bienvenido! Toca lo que brilla para empezar. Cada objeto guarda una muelita dorada.» con botón «¡Entendido!» (`guia-mapa` en `Mapa.tsx`/`escenas.css`), arriba para no tapar la puerta del cap. 1. Se muestra solo si `guiaMapaVista` es falso y no hay capítulos completados; al cerrarla se guarda `guiaMapaVista` en el progreso (campo nuevo, sin cambiar la versión del almacén). «Reiniciar progreso» la vuelve a mostrar.
 - Vercel (2026-12-07): proyecto `consultorio-lana` conectado a GitHub, variables `LANA_CLAVE` (la pone la autora) y `LANA_COOKIE_SECRET`, protección de Vercel activa. Primer `npm run verificar` completo con build: OK.
 
+## Corrección de la intro y arte completo del cap. 5 (2026-12-07)
+- Error narrativo detectado por la autora: en la intro, al abrir la puerta de la casita de Pérez se veía el consultorio. El guion dice que ahí vive Pérez y que el consultorio es el de su amiga; el consultorio se descubre en el cap. 2 (02.02). Ahora la intro usa `escenas/casa_abierta_perez_v2.webp` (interior de Pérez: camita, mesita con vela, estantería; misma casita que `casa_cerrada_v2`, verificado por superposición). `casa_abierta_v2` (consultorio) queda solo para el cap. 2. Esto reemplaza la «decisión narrativa» del 2026-11-29 sobre reutilizar la imagen.
+- Cap. 5: recibidas I4 y I5. `cap05/cap05_p03.webp` (941×1672; Tomi en el sillón, mano de la doctora con el espejo; una franja crema en el borde inferior corta el sillón: queda tapada por los controles) y `cap05/cap05_p04.webp` (dentadura; el original venía 982×1602, se escaló al ancho 941 y se completó el tope con el muro reflejado). Con esto el Lote I está completo; falta programar `cap05.ts`.
+
 ## Regla del premio (2026-11-29)
 - La muelita que se recoge al final de cada capítulo debe verse **grande** (ancho ≈ .26 del marco; ventana de cierre 150 px). Cap. 1: x .6, y .46, w .26; cap. 2: x .12, y .38, w .26 (la escondida de la p05 sigue pequeña: w .08).
 

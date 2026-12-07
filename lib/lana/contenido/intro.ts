@@ -8,7 +8,8 @@ export type { CapaPos };
  */
 export const RUTAS_INTRO = {
   casaCerrada: "escenas/casa_cerrada_v2.webp",
-  casaAbierta: "escenas/casa_abierta_v2.webp",
+  /** Puerta abierta con el interior de la casa de Pérez (el consultorio se descubre recién en el cap. 2, con casa_abierta_v2). */
+  casaAbierta: "escenas/casa_abierta_perez_v2.webp",
   perezSaludo: "personajes/perez_saludo_v2.webp",
   cofreFondo: "escenas/intro_cofre_fondo_v2.webp",
   perezPreocupado: "personajes/perez_preocupado_v2.webp",
@@ -39,7 +40,7 @@ export const intro: Pantalla[] = [
           "—¡Hola! ¡Qué alegría verte! Justo estaba buscando un ayudante para una misión muy importante. Pero antes de comenzar... ¿cómo te llamas?",
       },
     ],
-    imagen: { archivo: RUTAS_INTRO.casaAbierta, alt: "La puerta turquesa está abierta y el Ratoncito Pérez saluda desde la entrada." },
+    imagen: { archivo: RUTAS_INTRO.casaAbierta, alt: "La puerta turquesa está abierta y se ve el interior de la casita de Pérez, con una camita, una mesita con una vela y una estantería. Pérez saluda desde la entrada." },
     interaccion: { tipo: "avanzar" },
   },
   {

@@ -15,7 +15,15 @@ const APAGADA = lampara("apagada");
 const ENCENDIDA = lampara("encendida");
 const LUZ = capa("objetos/lampara/luz_suave.webp", "Una luz cálida y suave.", 300, 540, 360, 420);
 
-const LANA = capa("poses/lana_05.webp", "La Dra. Lana explica con calma, con una mano abierta.", 100, 655, 231, 455);
+// La doctora cambia de pose en cada pantalla (misma altura y mismos pies: 455 px, base en y 1110).
+// Ancho = ancho original × 455 / alto original.
+const LANA_ALTO = 455;
+const lana = (n: number, ancho: number, left: number, alt: string) => capa(`poses/lana_0${n}.webp`, alt, left, 655, ancho, LANA_ALTO);
+const LANA_SENALA = lana(2, 250, 94, "La Dra. Lana, de perfil, señala hacia arriba, hacia la lámpara.");
+const LANA_RIE = lana(4, 182, 124, "La Dra. Lana se ríe con una mano en la boca.");
+const LANA = lana(5, 231, 100, "La Dra. Lana le ofrece el interruptor con una mano abierta.");
+const LANA_EXPLICA = lana(3, 171, 60, "La Dra. Lana explica con calma, con las manos juntas.");
+const LANA_CONTENTA = lana(1, 183, 124, "La Dra. Lana sonríe contenta, de frente.");
 
 // En 04.04 el sillón y la doctora se corren a la izquierda para dejar a la vista el hueco bajo la mesa.
 const CORRIMIENTO = -75;
@@ -31,7 +39,7 @@ export const cap04: Pantalla[] = [
       { tipo: "dialogo", quien: "lana", texto: "—Casi —respondió la Dra. Lana—. Es una luz que me ayuda a ver tus dientes." },
     ],
     imagen: FONDO,
-    capas: [APAGADA, SILLON_CON_TOMI, ...BOTONES, LANA],
+    capas: [APAGADA, SILLON_CON_TOMI, ...BOTONES, LANA_SENALA],
     interaccion: { tipo: "avanzar" },
   },
   {
@@ -43,7 +51,7 @@ export const cap04: Pantalla[] = [
       { tipo: "narracion", texto: "Tomi soltó una carcajada." },
     ],
     imagen: FONDO,
-    capas: [ENCENDIDA, SILLON_CON_TOMI, ...BOTONES, LANA, LUZ, capa("poses/perez2_01.webp", "Pérez, con gafas de sol y las manos en la cintura, posa muy contento.", 610, 960, 100, 136)],
+    capas: [ENCENDIDA, SILLON_CON_TOMI, ...BOTONES, LANA_RIE, LUZ, capa("poses/perez2_01.webp", "Pérez, con gafas de sol y las manos en la cintura, posa muy contento.", 610, 960, 100, 136)],
     interaccion: { tipo: "avanzar" },
   },
   {
@@ -67,7 +75,7 @@ export const cap04: Pantalla[] = [
       ENCENDIDA,
       corrida(SILLON_CON_TOMI),
       ...BOTONES.map(corrida),
-      capa("poses/lana_05.webp", LANA.alt, 30, 655, 231, 455),
+      LANA_EXPLICA,
       capa("poses/perez2_04.webp", "Pérez, a cuatro patas, busca debajo de la mesa.", 560, 800, 150, 147),
     ],
     interaccion: { tipo: "avanzar" },
@@ -80,7 +88,7 @@ export const cap04: Pantalla[] = [
       { tipo: "dialogo", quien: "perez", texto: "—¡La encontramos!" },
     ],
     imagen: FONDO,
-    capas: [ENCENDIDA, SILLON_CON_TOMI, ...BOTONES, LANA, capa("poses/perez2_06.webp", "Pérez celebra con los brazos en alto.", 610, 935, 115, 155)],
+    capas: [ENCENDIDA, SILLON_CON_TOMI, ...BOTONES, LANA_CONTENTA, capa("poses/perez2_06.webp", "Pérez celebra con los brazos en alto.", 610, 935, 115, 155)],
     interaccion: {
       tipo: "recompensa",
       etiqueta: "Tocar la muelita dorada para recogerla",

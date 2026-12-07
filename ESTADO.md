@@ -131,6 +131,9 @@ Prevalecen 01–04; la guía 05 (Adviento) es solo metodología (su propuesta de
 - Proyecto `consultorio-lana` (equipo `dafaez`). Variables `LANA_CLAVE` y `LANA_COOKIE_SECRET` en **Production y Preview** (las ramas de trabajo se despliegan como Preview; sin `LANA_CLAVE` en Preview nadie puede entrar). La palabra es secreta y solo la autora puede reescribirla.
 - La dirección fija de la rama es `consultorio-lana-git-claude-keen-planck-p9kaky-dafaez.vercel.app` y apunta al último despliegue de esa rama. Cuidado: «Redeploy» de un despliegue viejo crea un despliegue nuevo con el código viejo y pisa esa dirección. Para actualizar, basta con subir un commit nuevo.
 
+## Poses de la doctora en el cap. 4 (2026-12-07)
+- La autora notó que la Dra. Lana no cambiaba de pose en todo el capítulo de la luz. Ahora: 04.01 de perfil señalando (`lana_02`), 04.02 riendo con la mano en la boca (`lana_04`), 04.03 mano abierta ofreciendo el interruptor (`lana_05`), 04.04 manos juntas explicando (`lana_03`, corrida a la izquierda), 04.05 de frente y contenta (`lana_01`). Misma altura (455 px) y mismos pies (base y 1110) en todas. Pendiente de aprobación de la autora; revisar si otros capítulos (2, 3) también repiten pose.
+
 ## Regla del premio (2026-11-29)
 - La muelita que se recoge al final de cada capítulo debe verse **grande** (ancho ≈ .26 del marco; ventana de cierre 150 px). Cap. 1: x .6, y .46, w .26; cap. 2: x .12, y .38, w .26 (la escondida de la p05 sigue pequeña: w .08).
 

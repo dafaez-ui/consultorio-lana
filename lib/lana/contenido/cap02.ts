@@ -1,4 +1,5 @@
 import type { CapaEscena, Pantalla } from "../tipos";
+import { capa } from "./composicion";
 
 /**
  * Capítulo 2 · «Una nueva amiga» · Acceso: Dra. Lana · Recompensa: Confianza.
@@ -84,6 +85,7 @@ export const cap02: Pantalla[] = [
     titulo: "El juego de los descubrimientos",
     bloques: [{ tipo: "dialogo", quien: "perez", texto: "—¿Puedes encontrar un cepillo, un espejo y una pequeña muelita? —pregunta Pérez." }],
     imagen: { archivo: "escenas/consultorio_mapa.webp", alt: "El consultorio con un cepillo, un espejo y una pequeña muelita escondida en el suelo, junto a la puerta." },
+    capas: [capa("poses/perez2_05.webp", "Pérez sonríe y levanta un dedito para proponer el juego.", 620, 915, 130, 180)],
     interaccion: {
       tipo: "buscar",
       avanzarAlTerminar: true,

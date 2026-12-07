@@ -212,4 +212,4 @@ Por error se instaló en `odontologia interactiva` y se sobrescribieron `package
 - 06.01–06.03 y 06.05: consultorio del cap. 4 + poses `lana3_01/02/03` y `perez3_01/03/05`; efectos colocados por la punta de `lana3_02` (60+317, 655+153).
 - 06.04: `cap06/cap06_fondo.webp` + `jeringa_triple.webp`. 06.06: `gota_grande.webp` + `muelita_06.webp`.
 - Imágenes recibidas y no usadas: `perez3_02/04/06`, `lana3_04..06` (5 y 6 cruzan la cara), segundo fondo alternativo.
-- Pendiente: Pérez en 02.05; 03.03 definitivo (opcional).
+- Pérez ya está en 02.05 (perez2_05). Pendiente: 03.03 definitivo (opcional).

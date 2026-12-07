@@ -18,4 +18,4 @@ export const BOTONES = [
 ];
 
 /** Platina (bandeja con las mangueras de jeringa, turbina y micromotor): a la derecha del paciente; su brazo toca el respaldo del sillón. */
-export const PLATINA = capa("objetos/equipo/platina.webp", "La platina de lana: una bandeja con tres mangueras de las que cuelgan la jeringa, la turbina y el micromotor.", 585, 690, 330, 290);
+export const PLATINA = capa("objetos/equipo/platina.webp", "La platina de lana: una bandeja con tres mangueras de las que cuelgan la jeringa, la turbina y el micromotor.", 585, 690, 250, 220);

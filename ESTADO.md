@@ -102,6 +102,12 @@ Prevalecen 01–04; la guía 05 (Adviento) es solo metodología (su propuesta de
 ## Capítulo 4 APROBADO por la autora (2026-12-03)
 - Aprobado tras reponer el sillón en 04.04 y 04.05. Siguiente: capítulo 5 «El espejito explorador». Pedido (prompt único + referencias en `para_chatgpt/cap05/`) en `docs/LOTE_I_CAPITULO_5.md`; esperando las 5 imágenes.
 
+## Capítulo 5 en curso (2026-12-07)
+- Recibidas 3 de 5 imágenes del Lote I: I1 hoja de poses 2 de la Dra. Lana con el espejo (`hojas_poses/hoja_lana_poses_2.webp` → `public/lana/poses/lana2_01..06`, mismo pelo y uniforme que la hoja aprobada), I2 espejo suelto (`objetos/espejo/espejo_dental.webp`, 400×1447) e I3 Pérez frente al espejo con su reflejo (`cap05/perez_espejo.webp`, una sola imagen Pérez+espejo; la variante con espejo más chico quedó en `referencias_oficiales/cap05/` como alternativa). Originales en `referencias_oficiales/cap05` y `hojas_poses`.
+- Observación de arte: en la pose 5 de la doctora solo lleva guante en la mano del espejo; el espejo en mano se ve más chico que el espejo suelto (aceptable, es perspectiva de mano).
+- Faltan I4 `cap05_p03.png` (Tomi + mano de la doctora con el espejo) e I5 `cap05_p04.png` (dentadura abierta). Sin programar todavía `cap05.ts`.
+- Proceso: este contenedor no tenía `node_modules`; `npm ci` antes de usar los scripts. No hay `.gitignore` que excluya `node_modules` (no commitearlo).
+
 ## Regla del premio (2026-11-29)
 - La muelita que se recoge al final de cada capítulo debe verse **grande** (ancho ≈ .26 del marco; ventana de cierre 150 px). Cap. 1: x .6, y .46, w .26; cap. 2: x .12, y .38, w .26 (la escondida de la p05 sigue pequeña: w .08).
 

@@ -45,6 +45,8 @@ export function Mapa({
   const [verAjustes, setVerAjustes] = useState(false);
   const caps = aventuraPrincipal.capitulos;
   const siguiente = siguienteCapitulo(p);
+  // Guía de bienvenida: solo la primera vez, y no si ya hay capítulos completados.
+  const verGuia = !p.guiaMapaVista && p.completados.length === 0;
 
   function alActivar(id: number) {
     if (capituloDesbloqueado(p, id)) {
@@ -104,6 +106,18 @@ export function Mapa({
             <PackageOpen aria-hidden="true" />
           </button>
         </header>
+
+        {verGuia ? (
+          <section className="guia-mapa" role="dialog" aria-label="Bienvenida al consultorio">
+            <h2>¡Bienvenido!</h2>
+            <p>
+              Toca lo que <strong>brilla</strong> para empezar. Cada objeto guarda una muelita dorada.
+            </p>
+            <button type="button" className="boton boton-chico" onClick={() => actualizarProgreso((x) => ({ ...x, guiaMapaVista: true }))}>
+              ¡Entendido!
+            </button>
+          </section>
+        ) : null}
 
         {!existeMapa ? <p className="nota-provisional">Zonas provisionales: se ajustarán con el mapa definitivo.</p> : null}
 

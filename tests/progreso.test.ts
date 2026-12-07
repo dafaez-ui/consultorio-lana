@@ -8,6 +8,7 @@ import {
   otorgarMuelita,
   puedeAbrirCofre,
   siguienteCapitulo,
+  VERSION_PROGRESO,
 } from "../lib/lana/progreso-logica.ts";
 
 test("solo el capítulo 1 está disponible al inicio", () => {
@@ -55,4 +56,10 @@ test("datos corruptos o de otra versión vuelven al estado inicial", () => {
   assert.equal(p.nombre, "");
   assert.equal(p.prefs.volumen, progresoInicial().prefs.volumen);
   assert.equal(p.prefs.sonido, false);
+});
+
+test("la guía del mapa empieza sin ver y se conserva al validar", () => {
+  assert.equal(progresoInicial().guiaMapaVista, false);
+  assert.equal(validarProgreso({ version: VERSION_PROGRESO, guiaMapaVista: true }).guiaMapaVista, true);
+  assert.equal(validarProgreso({ version: VERSION_PROGRESO }).guiaMapaVista, false);
 });

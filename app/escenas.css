@@ -129,3 +129,8 @@
   opacity: 0; animation: chispa 3.6s ease-in-out infinite; animation-delay: calc(var(--i) * .45s);
 }
 .capa-mapa { pointer-events: none; }
+
+/* Guía de bienvenida del mapa (solo la primera vez) */
+.guia-mapa { position: absolute; left: 6%; right: 6%; top: 10%; display: grid; gap: .35rem; justify-items: center; text-align: center; padding: .6rem .9rem; background: rgba(255, 250, 241, .97); border: 3px solid var(--rosa); border-radius: 22px; box-shadow: 0 6px 18px rgba(0, 0, 0, .18); z-index: 5; }
+.guia-mapa h2 { margin: 0; font-size: 1.05rem; }
+.guia-mapa p { margin: 0; font-weight: 700; font-size: .92rem; line-height: 1.25; }

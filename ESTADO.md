@@ -108,6 +108,10 @@ Prevalecen 01–04; la guía 05 (Adviento) es solo metodología (su propuesta de
 - Faltan I4 `cap05_p03.png` (Tomi + mano de la doctora con el espejo) e I5 `cap05_p04.png` (dentadura abierta). Sin programar todavía `cap05.ts`.
 - Proceso: este contenedor no tenía `node_modules`; `npm ci` antes de usar los scripts. No hay `.gitignore` que excluya `node_modules` (no commitearlo).
 
+## Guía de bienvenida del mapa (2026-12-07)
+- Pedido de la autora: al entrar por primera vez al consultorio debe decir qué hacer. Tarjeta «¡Bienvenido! Toca lo que brilla para empezar. Cada objeto guarda una muelita dorada.» con botón «¡Entendido!» (`guia-mapa` en `Mapa.tsx`/`escenas.css`), arriba para no tapar la puerta del cap. 1. Se muestra solo si `guiaMapaVista` es falso y no hay capítulos completados; al cerrarla se guarda `guiaMapaVista` en el progreso (campo nuevo, sin cambiar la versión del almacén). «Reiniciar progreso» la vuelve a mostrar.
+- Vercel (2026-12-07): proyecto `consultorio-lana` conectado a GitHub, variables `LANA_CLAVE` (la pone la autora) y `LANA_COOKIE_SECRET`, protección de Vercel activa. Primer `npm run verificar` completo con build: OK.
+
 ## Regla del premio (2026-11-29)
 - La muelita que se recoge al final de cada capítulo debe verse **grande** (ancho ≈ .26 del marco; ventana de cierre 150 px). Cap. 1: x .6, y .46, w .26; cap. 2: x .12, y .38, w .26 (la escondida de la p05 sigue pequeña: w .08).
 

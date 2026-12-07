@@ -21,6 +21,8 @@ export interface Preferencias {
 export interface Progreso {
   version: number;
   introVista: boolean;
+  /** La guía de bienvenida del mapa ya se mostró (solo la primera vez). */
+  guiaMapaVista: boolean;
   nombre: string; // opcional, solo local
   capituloActual: number | null;
   pantallaActual: number;
@@ -34,6 +36,7 @@ export function progresoInicial(): Progreso {
   return {
     version: VERSION_PROGRESO,
     introVista: false,
+    guiaMapaVista: false,
     nombre: "",
     capituloActual: null,
     pantallaActual: 0,
@@ -63,6 +66,7 @@ export function validarProgreso(raw: unknown): Progreso {
   return {
     version: VERSION_PROGRESO,
     introVista: r.introVista === true,
+    guiaMapaVista: r.guiaMapaVista === true,
     nombre: typeof r.nombre === "string" ? r.nombre.trim().slice(0, 30) : "",
     capituloActual: esIdValido(r.capituloActual) ? r.capituloActual : null,
     pantallaActual: typeof r.pantallaActual === "number" && Number.isInteger(r.pantallaActual) && r.pantallaActual >= 0 && r.pantallaActual < 20 ? r.pantallaActual : 0,

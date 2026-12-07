@@ -13,7 +13,9 @@ Método de poses sueltas: personajes y efectos sobre verde croma #00FF00, el fon
 
 Regla: en las escenas del consultorio no desaparecen los muebles entre pantallas.
 
-**Adjuntar:** `hoja_lana_poses_2.webp` (referencias_oficiales/hojas_poses), `hoja_perez_poses_2.webp`, `consultorio_mapa.webp` (la jeringa triple es el instrumento plateado con dos botones, turquesa y amarillo, y boquilla curva) y `cap05_p03.webp` (para el estilo de pared crema tejida).
+**Adjuntar:** `hoja_lana_poses_2.webp` (referencias_oficiales/hojas_poses), `hoja_perez_poses_2.webp`, la **foto real de una jeringa triple** (mango fino y cónico, cabezal inclinado con dos botoncitos, tubito metálico largo y delgado; la jeringa del carrito de `consultorio_mapa` NO es el modelo: quedó como garrafa) y `cap05_p03.webp` (para el estilo de pared crema tejida).
+
+**Diseño definitivo de la jeringa triple (2026-12-07, por pedido de la autora):** el de la foto real, en crochet plateado: mango delgado y cónico, cabezal inclinado con dos botones pequeños (turquesa y amarillo) y un tubito fino que sale en diagonal.
 
 ## Prompt único
 
@@ -23,7 +25,7 @@ Estamos haciendo un cuento infantil interactivo (niños de 3 a 8 años) sobre un
 Te adjunto 4 referencias:
 1) Dra. Lana (hoja de poses): pelo lacio color miel con raya al medio, ojos de cuenta negra, nariz tejida, mejillas rosadas, sonrisa bordada, ambo azul marino sobre remera blanca de manga larga, aros pequeños, collar dorado circular, reloj inteligente, zapatillas blancas.
 2) Ratoncito Pérez (hoja de poses): crema, orejas grandes rosadas por dentro, ojos de cuenta, chaleco turquesa con botones crema, moño rojo, bolso marrón cruzado con una muelita blanca, cola rosa.
-3) El consultorio. En el carrito está la JERINGA TRIPLE: un instrumento plateado cilíndrico, con dos botones redondos (uno turquesa y uno amarillo) y una boquilla curva arriba. Debe ser esa misma jeringa en todas las imágenes.
+3) Una FOTO REAL de una JERINGA TRIPLE dental. Hay que tejerla a crochet con ese mismo diseño: mango delgado y ligeramente cónico, cabezal inclinado arriba con DOS botones pequeños (uno turquesa y uno amarillo) y un tubito metálico fino y largo que sale en diagonal. Hilo plateado. Debe ser esa misma jeringa en todas las imágenes.
 4) Una escena de primer plano, solo como referencia del estilo de la pared crema tejida.
 
 Los personajes tienen que ser idénticos a las referencias (cara, pelo, ropa, colores y tamaño de puntos). No agregues texto, letras ni marcas de agua en ninguna imagen.
@@ -31,7 +33,7 @@ Los personajes tienen que ser idénticos a las referencias (cara, pelo, ropa, co
 Necesito 5 imágenes. Hacelas DE A UNA, en orden, cada una como archivo separado con el nombre indicado. Después de cada una esperá a que yo te diga «siguiente».
 
 IMAGEN 1 — hoja_lana_poses_3.png (1536x1024, horizontal)
-Fondo verde croma #00FF00 totalmente liso, sin sombras ni piso. 6 poses de la Dra. Lana de cuerpo entero, en 2 filas de 3, todas a la misma escala, bien separadas, sin tocarse ni cortarse. En todas sostiene la JERINGA TRIPLE (la de la referencia, con la boquilla curva):
+Fondo verde croma #00FF00 totalmente liso, sin sombras ni piso. 6 poses de la Dra. Lana de cuerpo entero, en 2 filas de 3, todas a la misma escala, bien separadas, sin tocarse ni cortarse. En todas sostiene la JERINGA TRIPLE (la de la foto real, tejida a crochet plateado, con el tubito fino apuntando hacia adelante):
 1. De pie, sonriendo, sosteniendo en alto la jeringa con la mano derecha, boquilla hacia arriba.
 2. De perfil mirando a la derecha, extendiendo la jeringa hacia adelante a la altura de la cintura, como para acercarla a la mano de alguien.
 3. De frente, explicando: la jeringa en la mano derecha a la altura del pecho y la otra mano abierta.
@@ -41,7 +43,7 @@ Fondo verde croma #00FF00 totalmente liso, sin sombras ni piso. 6 poses de la Dr
 Nada de verde en la muñeca ni en la jeringa.
 
 IMAGEN 2 — jeringa_triple.png (1536x1024, horizontal)
-Solo la JERINGA TRIPLE, grande, completa, vista de lado, horizontal, con la boquilla curva apuntando a la DERECHA y la punta de la boquilla cerca del borde derecho del dibujo, centrada. Los dos botones (turquesa y amarillo) bien visibles. Fondo verde croma #00FF00 liso, sin sombras, sin manos. Sin reflejos verdes en el metal.
+Solo la JERINGA TRIPLE de la foto real, tejida a crochet plateado, grande, completa y centrada. Vista de lado: el mango delgado y cónico abajo a la izquierda, un poco inclinado; el cabezal con los DOS botones pequeños (turquesa y amarillo) arriba; y el tubito fino y largo saliendo hacia la DERECHA y levemente hacia arriba, con la punta cerca del borde derecho del dibujo. Fondo verde croma #00FF00 liso, sin sombras, sin manos. Sin reflejos verdes en el metal.
 
 IMAGEN 3 — hoja_perez_poses_3.png (1536x1024, horizontal)
 Fondo verde croma #00FF00 totalmente liso. 6 poses de Pérez de cuerpo entero (diseño exacto de la referencia), en 2 filas de 3, misma escala, bien separadas:

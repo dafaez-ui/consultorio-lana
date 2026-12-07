@@ -137,6 +137,7 @@ Prevalecen 01–04; la guía 05 (Adviento) es solo metodología (su propuesta de
 
 ## Capítulo 6: pedido listo (2026-12-07)
 - Pedido de 5 imágenes en `docs/LOTE_J_CAPITULO_6.md` (hoja de Lana con la jeringa triple, jeringa aislada, hoja de Pérez con paraguas/bigotes al viento, efectos de aire/agua/gotita y fondo de primer plano). Todo por poses sueltas sobre verde + composición por código. Esperando las imágenes de la autora.
+- Jeringa triple: la primera prueba salió rara (parecía pipa/garrafa, igual que la del carrito del mapa). La autora aportó una foto real y el diseño definitivo pasa a ser ese (mango cónico, cabezal con 2 botones turquesa/amarillo, tubito fino). El pedido del Lote J se actualizó. La jeringa del carrito de `consultorio_mapa` no coincide; es pequeña y no se toca.
 - Próxima tanda de retoques: en 02.05 habla Pérez («¿Puedes encontrar un cepillo, un espejo y una pequeña muelita?») y no aparece en pantalla; añadir una pose de Pérez (`perez2_05` señalando arriba, o similar) sobre `consultorio_mapa`.
 
 ## Cap. 3, pantalla 03.03 con personajes (2026-12-07)

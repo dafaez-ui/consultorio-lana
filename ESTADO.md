@@ -231,3 +231,11 @@ Por error se instaló en `odontologia interactiva` y se sobrescribieron `package
 - La platina (`objetos/equipo/platina.webp`) aún no está compuesta en el consultorio.
 - Platina en el consultorio (2026-12-07): `PLATINA` en `composicion.ts` (585,690, 330×290; el brazo toca el respaldo del sillón, la bandeja queda sobre la encimera de la derecha y las mangueras sobre el cofre). Añadida a las escenas del consultorio de los caps. 4 (con `corrida` en 04.04), 5, 6 y 7. La salivadera (solo cap. 7) se corrió del borde: left 38 (antes 8); Lana en 07.02/07.05 a 185/160.
 - Platina retocada: color entibiado hacia el crema del mapa (el original blanco rosado queda en `referencias_oficiales/equipo_dental/platina.webp`) y más chica (250×220 en 585,690) para parecerse a la del mapa de inicio.
+
+## Carpeta local actualizada desde la web (2026-12-08)
+- Se copiaron los cambios de `github.com/dafaez-ui/consultorio-lana`, rama `claude/keen-planck-p9kaky` (commit fc5833a). La carpeta local no es un repo git: antes de programar aquí o en la web, confirmar cuál está más al día. Respaldo de lo reemplazado: `entrega_etapa3/respaldo_antes_de_web_2026-12-08.tar.gz`.
+- Verificado: tsc OK, eslint sin errores (1 aviso: `AIRE_AGUA` sin usar en `cap06.ts`), 6 tests OK, caps. 5–7 recorridos sin imágenes faltantes. Build no ejecutado.
+- Siguiente: capítulo 8 (`docs/LOTE_L_CAPITULO_8.md`).
+
+## Platina del inicio en todas las escenas del consultorio (2026-12-08)
+- La autora pidió ver en todas las pantallas la lámpara unida a la platina, como en el consultorio del inicio (la platina anterior no le gustó). `objetos/equipo/platina_inicio.webp` se recorta de `consultorio_mapa` con `scripts/recortar-platina.mjs`; posiciones fijas en `contenido/composicion.ts` (`lampara()` y `PLATINA`). Aplicado a caps. 3 (ahora sobre `cap04_fondo`), 4, 5, 6 y 7. La muelita de 04.05 pasó a la izquierda de la lámpara. Respaldo: `entrega_etapa3/respaldo_antes_de_platina_2026-12-08.tar.gz`. Pendiente de aprobación de la autora. Subido a la rama de la web el 2026-12-08 con autorización de la autora.

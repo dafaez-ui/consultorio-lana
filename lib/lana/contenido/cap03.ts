@@ -1,13 +1,14 @@
 import type { Pantalla } from "../tipos";
-import { BOTONES, H, SILLON_CON_TOMI, W, capa } from "./composicion";
+import { BOTONES, H, SILLON_CON_TOMI, W, capa, PLATINA, lampara } from "./composicion";
 
 /**
  * Capítulo 3 · «El sillón espacial» · Acceso: Sillón dental · Recompensa: Curiosidad.
  * Textos literales del guion (03.01–03.06). Rutas relativas a public/lana.
- * Las pantallas 02 y 05 se componen por capas sobre `cap03/cap03_fondo.webp` (consultorio sin sillón):
+ * Las pantallas 02 y 05 se componen por capas sobre `cap04/cap04_fondo.webp` (consultorio sin sillón) más la lámpara y la platina del inicio:
  * sillón de piezas + poses sueltas de Tomi, la Dra. Lana y Pérez (todas medidas en píxeles de la escena 941×1672).
  */
-const FONDO = { archivo: "cap03/cap03_fondo.webp", alt: "El consultorio de la Dra. Lana, con la alfombra redonda y el carrito con los instrumentos." };
+const EQUIPO = [lampara("encendida"), PLATINA];
+const FONDO = { archivo: "cap04/cap04_fondo.webp", alt: "El consultorio de la Dra. Lana, con la alfombra redonda y el carrito con los instrumentos." };
 
 export const cap03: Pantalla[] = [
   {
@@ -34,10 +35,11 @@ export const cap03: Pantalla[] = [
     ],
     imagen: FONDO,
     capas: [
+      ...EQUIPO,
       SILLON_CON_TOMI,
       ...BOTONES,
       capa("poses/lana_02.webp", "La Dra. Lana señala los botones del reposabrazos.", 94, 655, 250, 455),
-      capa("poses/perez_02.webp", "Pérez, con casco de astronauta, levanta un puño de pie sobre la encimera.", 585, 632, 93, 128),
+      capa("poses/perez_02.webp", "Pérez, con casco de astronauta, levanta un puño de pie sobre la encimera.", 762, 636, 93, 128),
     ],
     interaccion: { tipo: "avanzar" },
   },
@@ -49,9 +51,10 @@ export const cap03: Pantalla[] = [
     // La doctora invita al lector; Tomi se baja del sillón para mirar y Pérez sigue sobre la encimera.
     // El sillón se mueve por piezas (base, asiento, respaldo), por eso Tomi no puede quedar sentado.
     capas: [
+      ...EQUIPO,
       capa("poses/lana_05.webp", "La Dra. Lana invita a probar los botones, con una mano abierta.", 70, 655, 231, 455),
       capa("poses/tomi_01.webp", "Tomi, de pie junto al sillón, mira contento.", 705, 814, 147, 296),
-      capa("poses/perez_02.webp", "Pérez, con casco de astronauta, levanta un puño de pie sobre la encimera.", 585, 632, 93, 128),
+      capa("poses/perez_02.webp", "Pérez, con casco de astronauta, levanta un puño de pie sobre la encimera.", 762, 636, 93, 128),
     ],
     interaccion: {
       tipo: "sillon",
@@ -83,6 +86,7 @@ export const cap03: Pantalla[] = [
     ],
     imagen: FONDO,
     capas: [
+      ...EQUIPO,
       SILLON_CON_TOMI,
       capa("poses/lana_03.webp", "La Dra. Lana explica con calma, con las manos juntas.", 140, 655, 171, 455),
       capa("poses/perez_04.webp", "Pérez, sentado en la alfombra, los mira con curiosidad.", 585, 1000, 89, 108),

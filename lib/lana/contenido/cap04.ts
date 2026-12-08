@@ -1,5 +1,5 @@
 import type { CapaEscena, Pantalla } from "../tipos";
-import { BOTONES, PLATINA, SILLON_CON_TOMI, W, capa } from "./composicion";
+import { BOTONES, PLATINA, SILLON_CON_TOMI, W, capa, lampara } from "./composicion";
 
 /**
  * Capítulo 4 · «Una estrella sobre mi cabeza» · Acceso: Lámpara · Recompensa: Descubrimientos.
@@ -9,8 +9,6 @@ import { BOTONES, PLATINA, SILLON_CON_TOMI, W, capa } from "./composicion";
 const FONDO = { archivo: "cap04/cap04_fondo.webp", alt: "El consultorio de la Dra. Lana, con la encimera, la alfombra redonda y el carrito con los instrumentos." };
 
 // Las dos lámparas comparten lienzo: al cambiar una por otra no se mueven.
-const lampara = (estado: "encendida" | "apagada") =>
-  capa(`objetos/lampara/lampara_${estado}.webp`, `La lámpara dental de lana, ${estado}, apoyada en la encimera.`, 405, 404, 305, 341);
 const APAGADA = lampara("apagada");
 const ENCENDIDA = lampara("encendida");
 const LUZ = capa("objetos/lampara/luz_suave.webp", "Una luz cálida y suave.", 300, 540, 360, 420);
@@ -73,11 +71,11 @@ export const cap04: Pantalla[] = [
     imagen: FONDO,
     capas: [
       ENCENDIDA,
-      corrida(PLATINA),
+      PLATINA,
       corrida(SILLON_CON_TOMI),
       ...BOTONES.map(corrida),
       LANA_EXPLICA,
-      capa("poses/perez2_04.webp", "Pérez, a cuatro patas, busca debajo de la mesa.", 560, 800, 150, 147),
+      capa("poses/perez2_04.webp", "Pérez, a cuatro patas, busca debajo de la mesa.", 515, 830, 120, 118),
     ],
     interaccion: { tipo: "avanzar" },
   },
@@ -94,7 +92,7 @@ export const cap04: Pantalla[] = [
       tipo: "recompensa",
       etiqueta: "Tocar la muelita dorada para recogerla",
       sprite: { archivo: "objetos/muelita_04.webp", alt: "Una muelita dorada con una lupa bordada." },
-      pos: { x: 0.725, y: 0.575, w: 0.24 },
+      pos: { x: 0.24, y: 0.595, w: 0.23 },
     },
   },
 ];

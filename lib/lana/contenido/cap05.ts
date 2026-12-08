@@ -1,5 +1,5 @@
 import type { Pantalla } from "../tipos";
-import { BOTONES, PLATINA, SILLON_CON_TOMI, capa } from "./composicion";
+import { BOTONES, PLATINA, SILLON_CON_TOMI, capa, lampara } from "./composicion";
 
 /**
  * Capítulo 5 · «El espejito explorador» · Acceso: Espejo dental · Recompensa: Exploración.
@@ -8,7 +8,7 @@ import { BOTONES, PLATINA, SILLON_CON_TOMI, capa } from "./composicion";
  * 05.03 y 05.04–05.05 son primeros planos (cap05_p03 y cap05_p04).
  */
 const FONDO = { archivo: "cap04/cap04_fondo.webp", alt: "El consultorio de la Dra. Lana, con la encimera, la alfombra redonda y el carrito con los instrumentos." };
-const LAMPARA = capa("objetos/lampara/lampara_apagada.webp", "La lámpara dental de lana, apagada, apoyada en la encimera.", 405, 404, 305, 341);
+const LAMPARA = lampara("apagada");
 
 // Mismos pies y escala (0,906) que la doctora del cap. 4: la hoja nueva tiene el mismo tamaño de dibujo.
 const LANA_ESPEJO = capa("poses/lana2_01.webp", "La Dra. Lana sonríe y sostiene en alto un espejito redondo para mostrarlo.", 100, 661, 205, 449);

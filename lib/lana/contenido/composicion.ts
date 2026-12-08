@@ -17,5 +17,11 @@ export const BOTONES = [
   capa("objetos/boton_lila.webp", "Un botón lila del reposabrazos.", 369, 860, 15, 15),
 ];
 
-/** Platina (bandeja con las mangueras de jeringa, turbina y micromotor): a la derecha del paciente; su brazo toca el respaldo del sillón. */
-export const PLATINA = capa("objetos/equipo/platina.webp", "La platina de lana: una bandeja con tres mangueras de las que cuelgan la jeringa, la turbina y el micromotor.", 585, 690, 250, 220);
+/**
+ * Lámpara y platina tal como se ven en el consultorio del inicio. La platina (recortada de esa misma imagen con
+ * `scripts/recortar-platina.mjs`) va siempre después de la lámpara: tapa su base. No moverlas: el recorte incluye pared.
+ */
+export const lampara = (estado: "encendida" | "apagada") =>
+  capa(`objetos/lampara/lampara_${estado}.webp`, `La lámpara dental de lana, ${estado}, unida a la platina.`, 505, 472, 244, 273);
+
+export const PLATINA = capa("objetos/equipo/platina_inicio.webp", "La platina de lana: una bandeja con tres mangueras, sobre su soporte.", 604, 682, 142, 296);

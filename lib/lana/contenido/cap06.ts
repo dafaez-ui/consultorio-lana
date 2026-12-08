@@ -1,5 +1,5 @@
 import type { CapaEscena, Pantalla } from "../tipos";
-import { BOTONES, PLATINA, SILLON_CON_TOMI, capa } from "./composicion";
+import { BOTONES, PLATINA, SILLON_CON_TOMI, capa, lampara } from "./composicion";
 
 /**
  * Capítulo 6 · «Viento y gotitas» · Acceso: Jeringa triple · Recompensa: Sensaciones.
@@ -9,7 +9,7 @@ import { BOTONES, PLATINA, SILLON_CON_TOMI, capa } from "./composicion";
  */
 const FONDO = { archivo: "cap04/cap04_fondo.webp", alt: "El consultorio de la Dra. Lana, con la encimera, la alfombra redonda y el carrito con los instrumentos." };
 const FONDO_6 = { archivo: "cap06/cap06_fondo.webp", alt: "Una mesa de lana con una alfombrita, lista para mostrar la herramienta de aire y agua." };
-const LAMPARA = capa("objetos/lampara/lampara_apagada.webp", "La lámpara dental de lana, apagada, apoyada en la encimera.", 405, 404, 305, 341);
+const LAMPARA = lampara("apagada");
 
 // Doctora (escala ≈ 0,92: alto 455, pies en y 1110). La punta de la herramienta de cada pose, ya a escala.
 const LANA_EN_ALTO = capa("poses/lana3_01.webp", "La Dra. Lana levanta con cuidado la herramienta de aire y agua.", 100, 655, 248, 455);

@@ -251,3 +251,6 @@ Por error se instaló en `odontologia interactiva` y se sobrescribieron `package
 - `SALIVADERA` pasó a `composicion.ts` y aparece también en el cap. 8 (el consultorio la conserva desde el cap. 7).
 - **Observación:** el sillón de las poses nuevas de Tomi (`sillon8_*`) no es idéntico al de los caps. 4–7 (base crema en vez de durazno, otro cabezal y menos definición). Sin usar aún: Pérez con capita volando y músculos (`perez5_02/03`), Lana oliendo flor/inclinada (`lana5_04/05`), Tomi oliendo/soplando (`sillon8_05/06`), estrellitas y mano con destellos (`cap08/obj_05/06`).
 - Probado en móvil/escritorio local: las 6 pantallas, botones de pausa y respiración. Solo en la carpeta local; sin subir.
+
+## Capítulo 8 — personajes rehechos (2026-12-14)
+- La autora notó que sillón, Dra. Lana y Tomi del cap. 8 no coincidían con los caps. 2–7. Se rehicieron con las plantillas como referencia: hojas `hoja_tomi_sillon_8b.webp` y `hoja_lana_poses_5b.webp` (en `referencias_oficiales/hojas_poses/`). Sustituyen `sillon8_01..06` y `lana5_01..06` (mismo orden de Tomi; Lana cambió: 1 niega, 2 dedo, 3 mano arriba, 4 inclinada, 5 manos juntas, 6 saluda). `cap08.ts` actualizado. Pedido en `docs/LOTE_L2_CAPITULO_8_REHACER.md`. Pendiente de subir a Vercel.

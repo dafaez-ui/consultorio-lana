@@ -13,17 +13,17 @@ const LAMPARA = lampara("apagada");
 
 /** Tomi en el sillón: todas las poses comparten posición y alto (el sillón queda en el mismo sitio). */
 const tomi = (n: number, w: number, h: number, alt: string) => capa(`objetos/sillon/sillon8_0${n}.webp`, alt, 335, 685, Math.round((w * 368) / h), 368);
-const TOMI_NERVIOSO = tomi(1, 387, 506, "Tomi, sentado en el sillón, mira hacia abajo con el ceño preocupado y las manos sobre la panza.");
-const TOMI_IMAGINA = tomi(2, 388, 504, "Tomi, sentado en el sillón, mira hacia arriba con una mano en el mentón, imaginando.");
-const TOMI_MANO_ARRIBA = tomi(3, 387, 506, "Tomi, sentado en el sillón, levanta la mano con la palma abierta.");
-const TOMI_MANO_ABAJO = tomi(4, 387, 504, "Tomi, sentado en el sillón, sonríe aliviado con las manos sobre los reposabrazos.");
+const TOMI_NERVIOSO = tomi(1, 339, 503, "Tomi, sentado en el sillón, mira hacia abajo con el ceño preocupado y las manos sobre la panza.");
+const TOMI_IMAGINA = tomi(2, 338, 503, "Tomi, sentado en el sillón, mira hacia arriba con una mano en el mentón, imaginando.");
+const TOMI_MANO_ARRIBA = tomi(3, 338, 503, "Tomi, sentado en el sillón, levanta la mano con la palma abierta.");
+const TOMI_MANO_ABAJO = tomi(4, 338, 506, "Tomi, sentado en el sillón, sonríe aliviado con las manos sobre los reposabrazos.");
 
 /** Doctora (alto 455, pies en y 1110). */
 const lana = (n: number, w: number, h: number, left: number, alt: string) => capa(`poses/lana5_0${n}.webp`, alt, left, 655, Math.round((w * 455) / h), 455);
-const LANA_PAUSA = lana(1, 229, 501, 170, "La Dra. Lana sonríe y levanta una mano con la palma abierta: la señal de pausa.");
-const LANA_NIEGA = lana(3, 253, 500, 160, "La Dra. Lana sonríe y dice que no con las manos abiertas.");
-const LANA_SECRETO = lana(2, 212, 502, 170, "La Dra. Lana sonríe y levanta un dedo, como si contara un secreto.");
-const LANA_JUNTAS = lana(6, 186, 501, 170, "La Dra. Lana sonríe con las manos juntas, con cariño.");
+const LANA_PAUSA = lana(3, 214, 495, 170, "La Dra. Lana sonríe y levanta una mano con la palma abierta: la señal de pausa.");
+const LANA_NIEGA = lana(1, 200, 494, 165, "La Dra. Lana sonríe con los ojos cerrados y mueve la cabeza diciendo que no.");
+const LANA_SECRETO = lana(2, 202, 494, 170, "La Dra. Lana sonríe y levanta un dedo, como si contara un secreto.");
+const LANA_JUNTAS = lana(5, 204, 503, 170, "La Dra. Lana sonríe con las manos juntas, con cariño.");
 
 /** Pérez a la altura del suelo del consultorio. */
 const perez = (n: number, w: number, h: number, left: number, alt: string) => {

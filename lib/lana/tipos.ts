@@ -107,6 +107,10 @@ export type Interaccion =
   | { tipo: "efectos"; opciones: { id: string; etiqueta: string; texto: string; efecto: CapaEscena }[] }
   /** Vaso que se vacía: cada toque (o mantener pulsado) pasa al siguiente nivel del agua. `niveles` van de lleno a vacío; el aspirador va encima. Es opcional. */
   | { tipo: "vaciar"; niveles: CapaEscena[]; aspirador: CapaEscena; etiqueta: string }
+  /** Señal de pausa: «Levanto mi mano» muestra la capa `arriba` (fundido) y «Estoy preparado para continuar» vuelve a `abajo`. Es opcional. */
+  | { tipo: "pausa"; abajo: CapaEscena; arriba: CapaEscena; etiquetaLevantar: string; etiquetaContinuar: string; avisoLevantar: string; avisoContinuar: string }
+  /** Respiración opcional sin tiempos ni retenciones: cada toque alterna «oler la flor» (la flor crece suave) y «soplar la pluma» (la pluma se mece). */
+  | { tipo: "respirar"; flor: CapaEscena; pluma: CapaEscena; etiquetaOler: string; etiquetaSoplar: string; avisoOler: string; avisoSoplar: string }
   /** Última pantalla del capítulo: recoger la muelita (se entrega por completar, no por acertar). */
   | { tipo: "recompensa"; sprite: ImagenRef; pos: CapaPos; etiqueta: string };
 

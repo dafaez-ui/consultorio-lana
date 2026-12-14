@@ -25,3 +25,6 @@ export const lampara = (estado: "encendida" | "apagada") =>
   capa(`objetos/lampara/lampara_${estado}.webp`, `La lámpara dental de lana, ${estado}, unida a la platina.`, 505, 472, 244, 273);
 
 export const PLATINA = capa("objetos/equipo/platina_inicio.webp", "La platina de lana: una bandeja con tres mangueras, sobre su soporte.", 604, 682, 142, 296);
+
+/** Salivadera con el eyector, a la izquierda del sillón (desde el cap. 7). */
+export const SALIVADERA = capa("objetos/equipo/salivadera.webp", "La salivadera de lana, con su grifito, un vasito y dos mangueras de aspiración colgando de sus ganchos.", 38, 736, 140, 389);

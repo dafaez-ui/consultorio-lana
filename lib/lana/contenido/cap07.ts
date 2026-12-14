@@ -1,5 +1,5 @@
 import type { Pantalla } from "../tipos";
-import { BOTONES, PLATINA, capa, lampara } from "./composicion";
+import { BOTONES, PLATINA, SALIVADERA, capa, lampara } from "./composicion";
 
 /**
  * Capítulo 7 · «El señor Elefante» · Acceso: Aspirador · Recompensa: Tranquilidad.
@@ -10,7 +10,6 @@ import { BOTONES, PLATINA, capa, lampara } from "./composicion";
 const FONDO = { archivo: "cap04/cap04_fondo.webp", alt: "El consultorio de la Dra. Lana, con la encimera, la alfombra redonda y el carrito con los instrumentos." };
 const FONDO_MESA = { archivo: "cap06/cap06_fondo.webp", alt: "Una pared crema tejida y una mesa de lana turquesa, en primer plano." };
 const LAMPARA = lampara("apagada");
-const SALIVADERA = capa("objetos/equipo/salivadera.webp", "La salivadera de lana, con su grifito, un vasito y dos mangueras de aspiración colgando de sus ganchos.", 38, 736, 140, 389);
 
 /** Tomi sentado en el sillón con distintos gestos (misma cámara y misma posición que `sillon_con_tomi`). */
 const tomi = (n: number, alt: string) => capa(`objetos/sillon/sillon7_0${n}.webp`, alt, 348, 685, 251, 368);

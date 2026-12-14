@@ -143,6 +143,8 @@ export function Lector({
   }
   useEffect(() => pararAspirar, []);
 
+  const manoArriba = inter.tipo === "pausa" && hecha === "arriba";
+  const fase = inter.tipo === "respirar" && typeof hecha === "string" ? hecha : null;
   const luzEncendida = inter.tipo === "interruptor" && hecha === "si";
   const alternarLuz = () => setHechas((h) => ({ ...h, [pantalla.id]: h[pantalla.id] === "si" ? "no" : "si" }));
   const capaFija = (c: CapaEscena, className = "capa-mapa") =>
@@ -240,6 +242,20 @@ export function Lector({
         ) : null}
 
         {pantalla.capas?.map((c) => capaFija(c))}
+
+        {inter.tipo === "pausa" ? (
+          <>
+            {capaFija(inter.abajo)}
+            {capaFija(inter.arriba, `capa-mapa capa-luz${manoArriba ? " capa-luz-on" : ""}`)}
+          </>
+        ) : null}
+
+        {inter.tipo === "respirar" ? (
+          <>
+            {capaFija(inter.flor, `capa-mapa respira-flor${fase === "oler" ? " respira-oler" : ""}`)}
+            {capaFija(inter.pluma, `capa-mapa respira-pluma${fase === "soplar" ? " respira-sopla" : ""}`)}
+          </>
+        ) : null}
 
         {inter.tipo === "vaciar" ? (
           <>
@@ -444,6 +460,31 @@ export function Lector({
                   </button>
                 ))}
               </div>
+            </>
+          ) : null}
+          {inter.tipo === "pausa" ? (
+            <>
+              <p className="aviso-sillon" role="status" aria-live="polite">
+                {manoArriba ? inter.avisoLevantar : hecha === "abajo" ? inter.avisoContinuar : "Prueba los botones. No hay forma de equivocarse."}
+              </p>
+              <div className="botones-pausa" role="group" aria-label="Señal de pausa">
+                <button type="button" className="boton-sillon" aria-pressed={manoArriba} disabled={manoArriba} onClick={() => setHechas((h) => ({ ...h, [pantalla.id]: "arriba" }))}>
+                  <span>{inter.etiquetaLevantar}</span>
+                </button>
+                <button type="button" className="boton-sillon" disabled={!manoArriba} onClick={() => setHechas((h) => ({ ...h, [pantalla.id]: "abajo" }))}>
+                  <span>{inter.etiquetaContinuar}</span>
+                </button>
+              </div>
+            </>
+          ) : null}
+          {inter.tipo === "respirar" ? (
+            <>
+              <p className="aviso-sillon" role="status" aria-live="polite">
+                {fase === "oler" ? inter.avisoOler : fase === "soplar" ? inter.avisoSoplar : "Si quieres, respira con nosotros. Toca el botón cuando estés listo."}
+              </p>
+              <button type="button" className="boton boton-secundario boton-interruptor" onClick={() => setHechas((h) => ({ ...h, [pantalla.id]: h[pantalla.id] === "oler" ? "soplar" : "oler" }))}>
+                {fase === "oler" ? inter.etiquetaSoplar : inter.etiquetaOler}
+              </button>
             </>
           ) : null}
           {inter.tipo === "interruptor" ? (

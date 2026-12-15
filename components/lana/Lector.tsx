@@ -424,6 +424,11 @@ export function Lector({
               ))}
             </div>
           ) : null}
+          {inter.tipo === "buscar" && inter.contador ? (
+            <p className="aviso-sillon" role="status" aria-live="polite">
+              {hallados.length === inter.objetos.length ? inter.contador.mensajeFinal : `${inter.contador.etiqueta}: ${hallados.length} de ${inter.objetos.length}`}
+            </p>
+          ) : null}
           {inter.tipo === "vaciar" ? (
             <>
               <p className="aviso-sillon" role="status" aria-live="polite">

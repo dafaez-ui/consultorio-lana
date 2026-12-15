@@ -254,3 +254,9 @@ Por error se instaló en `odontologia interactiva` y se sobrescribieron `package
 
 ## Capítulo 8 — personajes rehechos (2026-12-14)
 - La autora notó que sillón, Dra. Lana y Tomi del cap. 8 no coincidían con los caps. 2–7. Se rehicieron con las plantillas como referencia: hojas `hoja_tomi_sillon_8b.webp` y `hoja_lana_poses_5b.webp` (en `referencias_oficiales/hojas_poses/`). Sustituyen `sillon8_01..06` y `lana5_01..06` (mismo orden de Tomi; Lana cambió: 1 niega, 2 dedo, 3 mano arriba, 4 inclinada, 5 manos juntas, 6 saluda). `cap08.ts` actualizado. Pedido en `docs/LOTE_L2_CAPITULO_8_REHACER.md`. Pendiente de subir a Vercel.
+
+## Capítulo 9 «Una boca de león» — programado (2026-12-15), solo local
+- Poses recibidas y cortadas: `objetos/sillon/sillon9_01..06`, `poses/lana6_01..06` (mascarilla y guantes), `poses/perez9_01..06`, `cap09/obj_01..06` (libreta, lápiz, mascarilla, guantes, pompas; sin usar aún). Hojas en `referencias_oficiales/hojas_poses/`.
+- `cap09.ts` registrado en `index.ts`: 09.01–09.06 con textos literales; 09.05 reutiliza `sillon8_03` (Tomi mano arriba); 09.06 con `muelita_09`.
+- 09.04: modelo `cap09/dentadura_20.webp` (rehecho: 10 dientes arriba y 10 abajo, comprobado) sobre `cap06_fondo`; 20 zonas con `buscar` + nuevo `contador` (tipos.ts y Lector.tsx): «Dientes contados: N de 20» y «¡Encontraste los 20 dientes de leche!». Zonas verificadas por superposición. Pendiente de revisión de la autora: tamaño táctil de los dientes de arriba (~25 px en móvil de 375).
+- tsc OK, eslint 0 errores. No recorrido aún en navegador ni subido a Vercel.

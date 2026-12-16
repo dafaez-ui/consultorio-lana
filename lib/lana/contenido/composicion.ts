@@ -28,3 +28,9 @@ export const PLATINA = capa("objetos/equipo/platina_inicio.webp", "La platina de
 
 /** Salivadera con el eyector, a la izquierda del sillón (desde el cap. 7). */
 export const SALIVADERA = capa("objetos/equipo/salivadera.webp", "La salivadera de lana, con su grifito, un vasito y dos mangueras de aspiración colgando de sus ganchos.", 38, 736, 140, 389);
+
+/**
+ * Tomi sentado en el sillón con distintos gestos (caps. 7–9). Todas las poses salen de la imagen aprobada
+ * `sillon_con_tomi`, así que el sillón mide lo mismo que en los caps. 3–6 y apoya en la misma línea (y 1053) que `SILLON_CON_TOMI`.
+ */
+export const tomiSillon = (gesto: string, alt: string) => capa(`objetos/sillon/tomi_sillon_${gesto}.webp`, alt, 323, 675, 300, 378);

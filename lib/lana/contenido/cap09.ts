@@ -1,5 +1,5 @@
 import type { ObjetoBuscar, Pantalla } from "../tipos";
-import { BOTONES, PLATINA, SALIVADERA, capa, lampara } from "./composicion";
+import { BOTONES, PLATINA, SALIVADERA, capa, lampara, tomiSillon } from "./composicion";
 
 /**
  * Capítulo 9 · «Una boca de león» · Acceso: Dentadura · Recompensa: Conocimiento.
@@ -11,19 +11,17 @@ const FONDO_MESA = { archivo: "cap06/cap06_fondo.webp", alt: "Una pared crema te
 const LAMPARA = lampara("apagada");
 const CONSULTORIO = [LAMPARA, SALIVADERA, PLATINA, ...BOTONES];
 
-/** Tomi en el sillón (misma posición y alto en todas las poses). Las poses 8 vienen del cap. 8. */
-const tomi = (archivo: string, w: number, h: number, alt: string) => capa(archivo, alt, 335, 685, Math.round((w * 368) / h), 368);
-const TOMI_CURIOSO = tomi("objetos/sillon/sillon9_01.webp", 339, 504, "Tomi, sentado en el sillón, mira con curiosidad y la boca en forma de «o».");
-const TOMI_LEON = tomi("objetos/sillon/sillon9_02.webp", 338, 504, "Tomi, sentado en el sillón, abre la boca muy grande como un león.");
-const TOMI_BOCA_ABIERTA = tomi("objetos/sillon/sillon9_03.webp", 338, 504, "Tomi, sentado en el sillón, abre la boca para la revisión y mira al frente.");
-const TOMI_PULGAR = tomi("objetos/sillon/sillon9_05.webp", 338, 507, "Tomi, sentado en el sillón, sonríe con el pulgar arriba.");
-const TOMI_MANO_ARRIBA = tomi("objetos/sillon/sillon8_03.webp", 338, 503, "Tomi, sentado en el sillón, levanta la mano con la palma abierta.");
+const TOMI_CURIOSO = tomiSillon("curioso", "Tomi, sentado en el sillón, mira con curiosidad y la boca en forma de «o».");
+const TOMI_LEON = tomiSillon("leon", "Tomi, sentado en el sillón, abre la boca muy grande como un león.");
+const TOMI_BOCA_ABIERTA = tomiSillon("boca_abierta", "Tomi, sentado en el sillón, abre la boca para la revisión y mira al frente.");
+const TOMI_PULGAR = tomiSillon("pulgar", "Tomi, sentado en el sillón, sonríe con el pulgar arriba.");
+const TOMI_MANO_ARRIBA = tomiSillon("mano_arriba", "Tomi, sentado en el sillón, levanta la mano con la palma abierta.");
 
 /** Doctora con mascarilla y guantes (alto 455, pies en y 1110). */
 const lana = (n: number, w: number, h: number, left: number, alt: string) => capa(`poses/lana6_0${n}.webp`, alt, left, 655, Math.round((w * 455) / h), 455);
-const LANA_GUANTES = lana(2, 232, 496, 150, "La Dra. Lana, con mascarilla y guantes, muestra las manos.");
-const LANA_MIRA = lana(4, 243, 497, 140, "La Dra. Lana, con mascarilla y guantes, se inclina con el espejito dental en la mano.");
-const LANA_PAUSA = lana(6, 248, 506, 150, "La Dra. Lana, con mascarilla, retira las manos y mira con ternura.");
+const LANA_GUANTES = lana(2, 232, 496, 120, "La Dra. Lana, con mascarilla y guantes, muestra las manos.");
+const LANA_MIRA = lana(4, 243, 497, 120, "La Dra. Lana, con mascarilla y guantes, se inclina con el espejito dental en la mano.");
+const LANA_PAUSA = lana(6, 248, 506, 115, "La Dra. Lana, con mascarilla, retira las manos y mira con ternura.");
 
 /** Pérez a la altura del suelo del consultorio. */
 const perez = (n: number, w: number, h: number, left: number, alt: string) => {

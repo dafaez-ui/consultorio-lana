@@ -1,5 +1,5 @@
 import type { Pantalla } from "../tipos";
-import { BOTONES, PLATINA, SALIVADERA, capa, lampara } from "./composicion";
+import { BOTONES, PLATINA, SALIVADERA, capa, lampara, tomiSillon } from "./composicion";
 
 /**
  * Capítulo 8 · «Mi superpoder secreto» · Acceso: Mano de Tomi · Recompensa: Valentía.
@@ -11,19 +11,17 @@ const FONDO = { archivo: "cap04/cap04_fondo.webp", alt: "El consultorio de la Dr
 const FONDO_MESA = { archivo: "cap06/cap06_fondo.webp", alt: "Una pared crema tejida y una mesa de lana turquesa, en primer plano." };
 const LAMPARA = lampara("apagada");
 
-/** Tomi en el sillón: todas las poses comparten posición y alto (el sillón queda en el mismo sitio). */
-const tomi = (n: number, w: number, h: number, alt: string) => capa(`objetos/sillon/sillon8_0${n}.webp`, alt, 335, 685, Math.round((w * 368) / h), 368);
-const TOMI_NERVIOSO = tomi(1, 339, 503, "Tomi, sentado en el sillón, mira hacia abajo con el ceño preocupado y las manos sobre la panza.");
-const TOMI_IMAGINA = tomi(2, 338, 503, "Tomi, sentado en el sillón, mira hacia arriba con una mano en el mentón, imaginando.");
-const TOMI_MANO_ARRIBA = tomi(3, 338, 503, "Tomi, sentado en el sillón, levanta la mano con la palma abierta.");
-const TOMI_MANO_ABAJO = tomi(4, 338, 506, "Tomi, sentado en el sillón, sonríe aliviado con las manos sobre los reposabrazos.");
+const TOMI_NERVIOSO = tomiSillon("nervioso", "Tomi, sentado en el sillón, mira hacia abajo con el ceño preocupado y las manos sobre la panza.");
+const TOMI_IMAGINA = tomiSillon("imagina", "Tomi, sentado en el sillón, mira hacia arriba con una mano en el mentón, imaginando.");
+const TOMI_MANO_ARRIBA = tomiSillon("mano_arriba", "Tomi, sentado en el sillón, levanta la mano con la palma abierta.");
+const TOMI_MANO_ABAJO = tomiSillon("mano_abajo", "Tomi, sentado en el sillón, sonríe aliviado con las manos sobre los reposabrazos.");
 
 /** Doctora (alto 455, pies en y 1110). */
 const lana = (n: number, w: number, h: number, left: number, alt: string) => capa(`poses/lana5_0${n}.webp`, alt, left, 655, Math.round((w * 455) / h), 455);
-const LANA_PAUSA = lana(3, 214, 495, 170, "La Dra. Lana sonríe y levanta una mano con la palma abierta: la señal de pausa.");
-const LANA_NIEGA = lana(1, 200, 494, 165, "La Dra. Lana sonríe con los ojos cerrados y mueve la cabeza diciendo que no.");
-const LANA_SECRETO = lana(2, 202, 494, 170, "La Dra. Lana sonríe y levanta un dedo, como si contara un secreto.");
-const LANA_JUNTAS = lana(5, 204, 503, 170, "La Dra. Lana sonríe con las manos juntas, con cariño.");
+const LANA_PAUSA = lana(3, 214, 495, 140, "La Dra. Lana sonríe y levanta una mano con la palma abierta: la señal de pausa.");
+const LANA_NIEGA = lana(1, 200, 494, 135, "La Dra. Lana sonríe con los ojos cerrados y mueve la cabeza diciendo que no.");
+const LANA_SECRETO = lana(2, 202, 494, 140, "La Dra. Lana sonríe y levanta un dedo, como si contara un secreto.");
+const LANA_JUNTAS = lana(5, 204, 503, 140, "La Dra. Lana sonríe con las manos juntas, con cariño.");
 
 /** Pérez a la altura del suelo del consultorio. */
 const perez = (n: number, w: number, h: number, left: number, alt: string) => {
@@ -34,8 +32,8 @@ const PEREZ_PATITA = perez(1, 402, 489, 630, "Pérez levanta una patita con orgu
 const PEREZ_CORAZON = perez(6, 323, 502, 650, "Pérez, con las dos patitas sobre el corazón, mira con cariño.");
 
 /** Nube de pensamiento sobre Tomi, con la capita de superhéroe dentro. */
-const NUBE = capa("cap08/obj_03.webp", "Una nube de pensamiento de lana blanca.", 505, 615, 200, 202);
-const CAPITA = capa("cap08/obj_04.webp", "Una capita roja de superhéroe, con una estrella dorada, flotando dentro de la nube.", 548, 655, 112, 94);
+const NUBE = capa("cap08/obj_03.webp", "Una nube de pensamiento de lana blanca.", 575, 590, 195, 197);
+const CAPITA = capa("cap08/obj_04.webp", "Una capita roja de superhéroe, con una estrella dorada, flotando dentro de la nube.", 617, 628, 110, 92);
 
 const CONSULTORIO = [LAMPARA, SALIVADERA, PLATINA, ...BOTONES];
 

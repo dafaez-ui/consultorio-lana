@@ -260,3 +260,7 @@ Por error se instaló en `odontologia interactiva` y se sobrescribieron `package
 - `cap09.ts` registrado en `index.ts`: 09.01–09.06 con textos literales; 09.05 reutiliza `sillon8_03` (Tomi mano arriba); 09.06 con `muelita_09`.
 - 09.04: modelo `cap09/dentadura_20.webp` (rehecho: 10 dientes arriba y 10 abajo, comprobado) sobre `cap06_fondo`; 20 zonas con `buscar` + nuevo `contador` (tipos.ts y Lector.tsx): «Dientes contados: N de 20» y «¡Encontraste los 20 dientes de leche!». Zonas verificadas por superposición. Pendiente de revisión de la autora: tamaño táctil de los dientes de arriba (~25 px en móvil de 375).
 - tsc OK, eslint 0 errores. No recorrido aún en navegador ni subido a Vercel.
+
+## Sillón unificado en caps. 7–9 (2026-12-16), solo local
+- Las poses de Tomi de los caps. 7–9 salían de otras hojas (sillón distinto y más chico). Se rehicieron desde `sillon_con_tomi` (hojas `hoja_sillon_A/B/C.webp`) → `objetos/sillon/tomi_sillon_*.webp`, con el helper `tomiSillon` en `composicion.ts`, mismo tamaño y apoyo que `SILLON_CON_TOMI` (caps. 3–6). Lana y la nube de 08.02 reacomodadas. Los `sillon7_*`, `sillon8_*`, `sillon9_*` quedan sin uso.
+- **Abierto:** el sillón del mapa (imagen del consultorio) mide ~365 px de ancho y en los capítulos 300 px (se redujo el 2026-12-01 porque Tomi se veía grande). Decidir si se agranda en los caps. 3–9 (implica recalibrar botones, luz, aire y agua).

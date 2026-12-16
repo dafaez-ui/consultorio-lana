@@ -1,5 +1,5 @@
 import type { Pantalla } from "../tipos";
-import { BOTONES, PLATINA, SALIVADERA, capa, lampara } from "./composicion";
+import { BOTONES, PLATINA, SALIVADERA, capa, lampara, tomiSillon } from "./composicion";
 
 /**
  * Capítulo 7 · «El señor Elefante» · Acceso: Aspirador · Recompensa: Tranquilidad.
@@ -11,16 +11,14 @@ const FONDO = { archivo: "cap04/cap04_fondo.webp", alt: "El consultorio de la Dr
 const FONDO_MESA = { archivo: "cap06/cap06_fondo.webp", alt: "Una pared crema tejida y una mesa de lana turquesa, en primer plano." };
 const LAMPARA = lampara("apagada");
 
-/** Tomi sentado en el sillón con distintos gestos (misma cámara y misma posición que `sillon_con_tomi`). */
-const tomi = (n: number, alt: string) => capa(`objetos/sillon/sillon7_0${n}.webp`, alt, 348, 685, 251, 368);
-const TOMI_SORPRENDIDO = tomi(1, "Tomi, sentado en el sillón, mira sorprendido hacia un lado con la boca abierta.");
-const TOMI_RIE = tomi(3, "Tomi, sentado en el sillón, se ríe con ganas.");
-const TOMI_ESCUCHA = tomi(2, "Tomi, sentado en el sillón, se lleva una mano a la oreja y escucha con una sonrisa.");
+const TOMI_SORPRENDIDO = tomiSillon("sorprendido", "Tomi, sentado en el sillón, mira sorprendido hacia un lado con la boca abierta.");
+const TOMI_RIE = tomiSillon("rie", "Tomi, sentado en el sillón, se ríe con ganas.");
+const TOMI_ESCUCHA = tomiSillon("escucha", "Tomi, sentado en el sillón, se lleva una mano a la oreja y escucha con una sonrisa.");
 
 /** Doctora (alto 455, pies en y 1110): se calcula el ancho por la proporción de cada pose. */
 const lana = (n: number, w: number, h: number, left: number, alt: string) => capa(`poses/lana4_0${n}.webp`, alt, left, 655, Math.round((w * 455) / h), 455);
-const LANA_SENALA = lana(1, 271, 495, 185, "La Dra. Lana sonríe y señala con la mano abierta hacia la salivadera, a su izquierda.");
-const LANA_JUNTAS = lana(6, 204, 502, 160, "La Dra. Lana sonríe con las manos juntas, tranquila.");
+const LANA_SENALA = lana(1, 271, 495, 155, "La Dra. Lana sonríe y señala con la mano abierta hacia la salivadera, a su izquierda.");
+const LANA_JUNTAS = lana(6, 204, 502, 130, "La Dra. Lana sonríe con las manos juntas, tranquila.");
 
 /** Pérez a la altura del suelo del consultorio (alto ≈ 195). */
 const perezC = (n: number, w: number, h: number, left: number, top: number, alt: string, alto = 195) =>

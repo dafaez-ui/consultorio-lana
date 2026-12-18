@@ -264,3 +264,10 @@ Por error se instaló en `odontologia interactiva` y se sobrescribieron `package
 ## Sillón unificado en caps. 7–9 (2026-12-16), solo local
 - Las poses de Tomi de los caps. 7–9 salían de otras hojas (sillón distinto y más chico). Se rehicieron desde `sillon_con_tomi` (hojas `hoja_sillon_A/B/C.webp`) → `objetos/sillon/tomi_sillon_*.webp`, con el helper `tomiSillon` en `composicion.ts`, mismo tamaño y apoyo que `SILLON_CON_TOMI` (caps. 3–6). Lana y la nube de 08.02 reacomodadas. Los `sillon7_*`, `sillon8_*`, `sillon9_*` quedan sin uso.
 - **Abierto:** el sillón del mapa (imagen del consultorio) mide ~365 px de ancho y en los capítulos 300 px (se redujo el 2026-12-01 porque Tomi se veía grande). Decidir si se agranda en los caps. 3–9 (implica recalibrar botones, luz, aire y agua).
+
+## Capítulo 10 «El cepillito bailarín» — programado (2026-12-18), solo local
+- Hojas recibidas y cortadas: `hoja_lana_poses_7` → `poses/lana7_01..06` (mascarilla/guantes; micromotor en 1–3), `hoja_perez_poses_10` → `poses/perez10_01..06` (baile), `objetos_cap10` → `cap10/obj_01..06` (micromotor, cepillito, muela, 2 manchas, notas). Hojas en `referencias_oficiales/hojas_poses/`.
+- `cap10.ts` registrado: 10.01–10.06 con textos literales; Tomi con `tomiSillon` (curioso, mano_abajo, contento); 10.03 reutiliza `cap09/dentadura_20`; 10.06 con `muelita_10`.
+- 10.04: nueva opción `limpiar` en `buscar` (tipos.ts, Lector.tsx, lector.css): 5 manchas superficiales (amarilla/café, sin caries) que se desvanecen al tocarlas; contador «Manchas limpias: N de 5» y «¡Muela limpia!» (textos de la interfaz, no del guion).
+- 10.01 «Sonido opcional»: aún sin audio (no hay archivo de sonido); se puede añadir cuando exista.
+- tsc OK, eslint 0 errores. Escenas vistas en composición por código; no recorrido en navegador ni subido a Vercel.

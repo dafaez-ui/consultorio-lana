@@ -290,6 +290,7 @@ export function Lector({
                     <div
                       className="objeto-buscar"
                       data-hallado={hallado || undefined}
+                      data-limpio={(hallado && inter.limpiar) || undefined}
                       style={{ left: `${o.sprite.pos.x * 100}%`, bottom: `${o.sprite.pos.y * 100}%`, width: `${o.sprite.pos.w * 100}%`, aspectRatio: o.sprite.relacion }}
                     >
                       {existe[o.sprite.archivo] ? (

@@ -114,3 +114,8 @@
 .respira-sopla { animation: pluma-mece 3.5s ease-in-out infinite; }
 @keyframes pluma-mece { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(7deg); } }
 @media (prefers-reduced-motion: reduce) { .respira-flor, .respira-pluma { transition: none; } .respira-sopla { animation: none; transform: rotate(5deg); } }
+
+/* Manchas que se limpian al tocarlas (cap. 10): se desvanecen sin saltos. */
+.objeto-buscar { transition: opacity .7s ease; }
+.objeto-buscar[data-limpio] { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .objeto-buscar { transition: none; } }

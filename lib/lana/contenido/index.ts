@@ -58,7 +58,10 @@ export function rutasDe(lista: Pantalla[]): string[] {
     if (i.tipo === "vaciar") for (const c of [...i.niveles, i.aspirador]) rutas.add(c.archivo);
     if (i.tipo === "recompensa") rutas.add(i.sprite.archivo);
     if (i.tipo === "sillon") for (const c of Object.values(i.capas)) rutas.add(c.archivo);
-    if (i.tipo === "buscar") for (const o of i.objetos) if (o.sprite) rutas.add(o.sprite.archivo);
+    if (i.tipo === "buscar") {
+      for (const o of i.objetos) if (o.sprite) rutas.add(o.sprite.archivo);
+      if (i.cepillo) rutas.add(i.cepillo.sprite.archivo);
+    }
     if (i.tipo === "eleccion") for (const o of i.opciones) if (o.icono) rutas.add(o.icono);
   }
   return [...rutas];

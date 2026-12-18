@@ -97,7 +97,7 @@ export type Interaccion =
    * Tocar objetos de la escena (en cualquier orden, o uno tras otro con `enOrden`).
    * Es opcional: se puede avanzar sin hacerla. Con `avanzarAlTerminar` pasa sola a la pantalla siguiente.
    */
-  | { tipo: "buscar"; objetos: ObjetoBuscar[]; enOrden?: boolean; avanzarAlTerminar?: boolean; contador?: { etiqueta: string; mensajeFinal: string }; limpiar?: boolean }
+  | { tipo: "buscar"; objetos: ObjetoBuscar[]; enOrden?: boolean; avanzarAlTerminar?: boolean; contador?: { etiqueta: string; mensajeFinal: string }; limpiar?: boolean; cepillo?: { sprite: CapaEscena; punta: { x: number; y: number }; reposo: { x: number; y: number } } }
   | { tipo: "arrastrar"; alternativaToque: true }
   | { tipo: "conteo"; total: number }
   | { tipo: "animacion" }

@@ -312,6 +312,24 @@ export function Lector({
             })
           : null}
 
+        {inter.tipo === "buscar" && inter.cepillo && existe[inter.cepillo.sprite.archivo] ? (
+          (() => {
+            const c = inter.cepillo;
+            const ultimo = inter.objetos.find((o) => o.id === hallados[hallados.length - 1]);
+            const x = ultimo ? ultimo.zona.x + ultimo.zona.w / 2 : c.reposo.x;
+            const y = ultimo ? ultimo.zona.y + ultimo.zona.h / 2 : c.reposo.y;
+            return (
+              <div
+                className="cepillo-limpia"
+                style={{ left: `${x * 100}%`, top: `${y * 100}%`, width: `${c.sprite.pos.w * 100}%`, aspectRatio: c.sprite.relacion, transform: `translate(${-c.punta.x * 100}%, ${-c.punta.y * 100}%)` }}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element -- WebP con alfa */}
+                <img key={hallados.length} className={hallados.length ? "cepillo-frota" : undefined} src={`/lana/${c.sprite.archivo}`} alt="" draggable={false} />
+              </div>
+            );
+          })()
+        ) : null}
+
         {inter.tipo === "sillon" ? (
           <div
             className="sillon-piezas"

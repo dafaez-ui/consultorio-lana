@@ -119,3 +119,11 @@
 .objeto-buscar { transition: opacity .7s ease; }
 .objeto-buscar[data-limpio] { opacity: 0; }
 @media (prefers-reduced-motion: reduce) { .objeto-buscar { transition: none; } }
+
+/* Cepillito del cap. 10: viaja hasta la mancha tocada y la frota un instante antes de que se desvanezca. */
+.cepillo-limpia { position: absolute; z-index: 2; pointer-events: none; transition: left .55s ease, top .55s ease; }
+.cepillo-limpia img { width: 100%; height: 100%; object-fit: contain; display: block; transform-origin: 70% 50%; }
+.cepillo-frota { animation: frota .6s ease-in-out .5s 1 both; }
+@keyframes frota { 0%, 100% { transform: rotate(0); } 20% { transform: rotate(-9deg); } 40% { transform: rotate(8deg); } 60% { transform: rotate(-7deg); } 80% { transform: rotate(5deg); } }
+.objeto-buscar[data-limpio] { transition-delay: 1s; }
+@media (prefers-reduced-motion: reduce) { .cepillo-limpia { transition: none; } .cepillo-frota { animation: none; } .objeto-buscar[data-limpio] { transition-delay: 0s; } }

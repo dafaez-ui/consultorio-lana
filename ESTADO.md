@@ -271,3 +271,8 @@ Por error se instaló en `odontologia interactiva` y se sobrescribieron `package
 - 10.04: nueva opción `limpiar` en `buscar` (tipos.ts, Lector.tsx, lector.css): 5 manchas superficiales (amarilla/café, sin caries) que se desvanecen al tocarlas; contador «Manchas limpias: N de 5» y «¡Muela limpia!» (textos de la interfaz, no del guion).
 - 10.01 «Sonido opcional»: aún sin audio (no hay archivo de sonido); se puede añadir cuando exista.
 - tsc OK, eslint 0 errores. Escenas vistas en composición por código; no recorrido en navegador ni subido a Vercel.
+
+## Capítulo 10 — ajustes de la autora (2026-12-18), solo local
+- Tomi no miraba a la doctora; 10.02 no gustaba; modelo gigante en 10.03; la doctora miraba a Pérez en 10.05. Nuevas hojas: `hoja_sillon_D` → `objetos/sillon/tomi_sillon_mira_{curioso,modelo,atento,contento}.webp` (Tomi mira a la izquierda; «modelo» sostiene una dentadura chica) y `hoja_lana_poses_8` → `poses/lana8_01..04` (doctora de 3/4 hacia Tomi; escala 0,774 para igualar su altura). `cap10.ts`: 10.01, 10.02, 10.03, 10.05 y 10.06 rehechas con ellas; 10.02 muestra a la doctora con el micromotor y el cepillito ampliado al lado; 10.03 sin la dentadura gigante.
+- 10.04: el cepillito (`cepillo` en `buscar`) viaja a cada mancha tocada, la frota y la mancha se desvanece (tipos.ts, Lector.tsx, lector.css). Pendiente probar en el navegador.
+- tsc OK, eslint 0 errores. Sin subir a Vercel.

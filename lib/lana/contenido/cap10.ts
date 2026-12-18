@@ -1,5 +1,5 @@
 import type { ObjetoBuscar, Pantalla } from "../tipos";
-import { BOTONES, PLATINA, SALIVADERA, capa, lampara, tomiSillon } from "./composicion";
+import { BOTONES, PLATINA, SALIVADERA, capa, lampara } from "./composicion";
 
 /**
  * Capítulo 10 · «El cepillito bailarín» · Acceso: Cepillo de profilaxis · Recompensa: Cuidado.
@@ -10,8 +10,14 @@ const FONDO = { archivo: "cap04/cap04_fondo.webp", alt: "El consultorio de la Dr
 const FONDO_MESA = { archivo: "cap06/cap06_fondo.webp", alt: "Una pared crema tejida y una mesa de lana turquesa, en primer plano." };
 const CONSULTORIO = [lampara("apagada"), SALIVADERA, PLATINA, ...BOTONES];
 
-/** Doctora con mascarilla y guantes (pies en y 1110 en el consultorio). */
-const lana = (n: number, w: number, h: number, left: number, alt: string, alto = 455, top = 655) => capa(`poses/lana7_0${n}.webp`, alt, left, top, Math.round((w * alto) / h), alto);
+/** Doctora girada hacia Tomi (hoja 8): misma escala que la anterior, pies en y 1110. */
+const lanaMira = (n: number, w: number, h: number, left: number, alt: string) => {
+  const alto = Math.round(h * 0.774);
+  return capa(`poses/lana8_0${n}.webp`, alt, left, 1110 - alto, Math.round(w * 0.774), alto);
+};
+/** Tomi mirando a la doctora (hoja D). */
+const tomiMira = (gesto: string, alt: string) => capa(`objetos/sillon/tomi_sillon_mira_${gesto}.webp`, alt, 323, 675, 300, 378);
+
 /** Pérez a la altura del suelo del consultorio. */
 const perez = (n: number, w: number, h: number, left: number, alt: string, base = 1110, escala = 0.41) => {
   const alto = Math.round(h * escala);
@@ -52,8 +58,8 @@ export const cap10: Pantalla[] = [
     imagen: FONDO,
     capas: [
       ...CONSULTORIO,
-      tomiSillon("curioso", "Tomi, sentado en el sillón, mira con curiosidad."),
-      lana(1, 197, 496, 110, "La Dra. Lana sostiene el micromotor con el cepillito."),
+      tomiMira("curioso", "Tomi, sentado en el sillón, mira a la doctora con curiosidad."),
+      lanaMira(1, 287, 588, 70, "La Dra. Lana mira a Tomi y sostiene el micromotor con el cepillito."),
       perez(1, 373, 481, 625, "Pérez mueve las patitas al ritmo de la música."),
       NOTAS,
     ],
@@ -66,10 +72,12 @@ export const cap10: Pantalla[] = [
       { tipo: "dialogo", quien: "lana", texto: "—Este pequeño cepillo gira —explicó la Dra. Lana—. A veces lo utilizamos para limpiar y pulir los dientes." },
       { tipo: "narracion", texto: "La doctora se lo mostró antes de acercarlo a su boca." },
     ],
-    imagen: FONDO_MESA,
+    imagen: FONDO,
     capas: [
-      capa("cap10/obj_01.webp", "El micromotor de lana, con un cepillito redondo en la punta.", 70, 640, 360, 515),
-      capa("cap10/obj_02.webp", "El cepillito de profilaxis, una copita de cerdas suaves que gira.", 460, 760, 440, 391),
+      ...CONSULTORIO,
+      tomiMira("atento", "Tomi, sentado en el sillón, mira atento a la doctora."),
+      lanaMira(1, 287, 588, 70, "La Dra. Lana muestra el micromotor con el cepillito que gira."),
+      capa("cap10/obj_02.webp", "El cepillito de profilaxis, una copita de cerdas suaves que gira.", 270, 500, 200, 178),
     ],
     interaccion: { tipo: "avanzar" },
   },
@@ -80,12 +88,13 @@ export const cap10: Pantalla[] = [
       { tipo: "narracion", texto: "Sobre una dentadura de lana, la doctora mostró cómo giraba el cepillo. Pérez comenzó a bailar al ritmo del sonido." },
       { tipo: "dialogo", quien: "perez", texto: "—¡Soy el mejor bailarín del consultorio!" },
     ],
-    imagen: FONDO_MESA,
+    imagen: FONDO,
     capas: [
-      capa("cap09/dentadura_20.webp", "Una dentadura de lana.", 400, 700, 480, 571),
-      lana(3, 262, 493, 10, "La Dra. Lana, inclinada, muestra el cepillo sobre la dentadura.", 560, 700),
-      perez(2, 406, 478, 280, "Pérez baila con los brazos abiertos.", 1300, 0.5),
-      capa("cap10/obj_06.webp", "Tres notas musicales doradas de lana flotan en el aire.", 300, 760, 130, 108),
+      ...CONSULTORIO,
+      tomiMira("modelo", "Tomi, sentado en el sillón, sostiene un modelito de dentadura de lana."),
+      lanaMira(2, 296, 578, 60, "La Dra. Lana, inclinada hacia Tomi, muestra con el micromotor cómo gira el cepillito sobre el modelo."),
+      perez(2, 406, 478, 650, "Pérez baila con los brazos abiertos."),
+      capa("cap10/obj_06.webp", "Tres notas musicales doradas de lana flotan en el aire.", 720, 800, 130, 108),
     ],
     interaccion: { tipo: "avanzar" },
   },
@@ -99,6 +108,11 @@ export const cap10: Pantalla[] = [
       tipo: "buscar",
       objetos: MANCHAS,
       limpiar: true,
+      cepillo: {
+        sprite: capa("cap10/obj_02.webp", "El cepillito de profilaxis, que gira para limpiar.", 0, 0, 200, 178),
+        punta: { x: 0.72, y: 0.5 },
+        reposo: { x: 0.8, y: 0.76 },
+      },
       contador: { etiqueta: "Manchas limpias", mensajeFinal: "¡Muela limpia!" },
     },
   },
@@ -111,8 +125,8 @@ export const cap10: Pantalla[] = [
     imagen: FONDO,
     capas: [
       ...CONSULTORIO,
-      tomiSillon("mano_abajo", "Tomi, sentado en el sillón, escucha con una sonrisa."),
-      lana(5, 240, 499, 100, "La Dra. Lana se inclina con ternura para conversar con Tomi."),
+      tomiMira("atento", "Tomi, sentado en el sillón, escucha a la doctora con una sonrisa."),
+      lanaMira(3, 316, 606, 60, "La Dra. Lana conversa con Tomi y lo mira con ternura."),
       perez(6, 355, 502, 640, "Pérez escucha con una mano en la oreja."),
     ],
     interaccion: { tipo: "avanzar" },
@@ -124,8 +138,8 @@ export const cap10: Pantalla[] = [
     imagen: FONDO,
     capas: [
       ...CONSULTORIO,
-      tomiSillon("contento", "Tomi, sentado en el sillón, sonríe contento."),
-      lana(6, 196, 502, 110, "La Dra. Lana sonríe con las manos juntas."),
+      tomiMira("contento", "Tomi, sentado en el sillón, sonríe contento."),
+      lanaMira(4, 221, 604, 90, "La Dra. Lana mira a Tomi y sonríe con las manos juntas."),
       perez(4, 405, 506, 620, "Pérez da una última vuelta de baile."),
     ],
     interaccion: {

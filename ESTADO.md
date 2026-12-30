@@ -282,4 +282,5 @@ Por error se instaló en `odontologia interactiva` y se sobrescribieron `package
 - tsc OK, eslint de cap10 limpio. Sin probar en navegador y sin subir a Vercel.
 
 ## Cartel en el mapa (2026-12-30), solo local
-- `components/lana/CartelConsultorio.tsx` (SVG con dientito) sobre la pared del mapa; estilo en `app/escenas.css`. Sin probar en navegador ni subir.
+- Cartel tejido `public/lana/objetos/cartel.webp` (hoja `hoja_cartel`), puesto por `components/lana/CartelConsultorio.tsx`; reemplazó al dibujo SVG, que la autora descartó. Sin subir.
+- Capítulo 11: recibidas `cap11/escena_11_01..03.webp`; faltan 11.05, 11.06 y el cepillo suelto.

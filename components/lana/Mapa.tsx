@@ -17,6 +17,7 @@ import {
 } from "@/lib/lana/progreso-logica";
 import { actualizarProgreso, reiniciarProgreso, useProgreso } from "./almacen-progreso";
 import { Ajustes } from "./Ajustes";
+import { CartelConsultorio } from "./CartelConsultorio";
 import { Coleccion } from "./Coleccion";
 import { CapaPersonaje, Destellos, Escena, Hotspot, ImagenEscena, type EstadoHotspot } from "./Escena";
 import { IconoMuelita } from "./iconos";
@@ -89,6 +90,7 @@ export function Mapa({
             onActivar={() => alActivar(c.id)}
           />
         ))}
+        <CartelConsultorio />
         <Destellos cantidad={5} />
 
         <header className="barra-mapa">

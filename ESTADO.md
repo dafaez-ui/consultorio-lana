@@ -280,3 +280,6 @@ Por error se instaló en `odontologia interactiva` y se sobrescribieron `package
 ## Capítulo 10 en escenas completas (2026-12-30), solo local
 - 10.01, 10.03, 10.05 y 10.06 usan una sola ilustración (`public/lana/cap10/escena_10_0X.webp`); notas y muelita 10 siguen por código. La 10.02 también es escena completa (`escena_10_02.webp`). 10.04 sin cambios.
 - tsc OK, eslint de cap10 limpio. Sin probar en navegador y sin subir a Vercel.
+
+## Cartel en el mapa (2026-12-30), solo local
+- `components/lana/CartelConsultorio.tsx` (SVG con dientito) sobre la pared del mapa; estilo en `app/escenas.css`. Sin probar en navegador ni subir.

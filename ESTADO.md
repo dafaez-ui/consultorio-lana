@@ -276,3 +276,7 @@ Por error se instaló en `odontologia interactiva` y se sobrescribieron `package
 - Tomi no miraba a la doctora; 10.02 no gustaba; modelo gigante en 10.03; la doctora miraba a Pérez en 10.05. Nuevas hojas: `hoja_sillon_D` → `objetos/sillon/tomi_sillon_mira_{curioso,modelo,atento,contento}.webp` (Tomi mira a la izquierda; «modelo» sostiene una dentadura chica) y `hoja_lana_poses_8` → `poses/lana8_01..04` (doctora de 3/4 hacia Tomi; escala 0,774 para igualar su altura). `cap10.ts`: 10.01, 10.02, 10.03, 10.05 y 10.06 rehechas con ellas; 10.02 muestra a la doctora con el micromotor y el cepillito ampliado al lado; 10.03 sin la dentadura gigante.
 - 10.04: el cepillito (`cepillo` en `buscar`) viaja a cada mancha tocada, la frota y la mancha se desvanece (tipos.ts, Lector.tsx, lector.css). Pendiente probar en el navegador.
 - tsc OK, eslint 0 errores. Sin subir a Vercel.
+
+## Capítulo 10 en escenas completas (2026-12-30), solo local
+- 10.01, 10.03, 10.05 y 10.06 usan una sola ilustración (`public/lana/cap10/escena_10_0X.webp`); notas y muelita 10 siguen por código. La 10.02 también es escena completa (`escena_10_02.webp`). 10.04 sin cambios.
+- tsc OK, eslint de cap10 limpio. Sin probar en navegador y sin subir a Vercel.

@@ -286,7 +286,7 @@ Por error se instaló en `odontologia interactiva` y se sobrescribieron `package
 - Capítulo 11: recibidas `cap11/escena_11_01..03.webp`; faltan 11.05, 11.06 y el cepillo suelto.
 
 ## Capítulo 11 «La misión de las sonrisas» (2027-01-01), solo local
-- `lib/lana/contenido/cap11.ts` registrado. Escenas `cap11/escena_11_{01,02,03,05,06}.webp`; en la 11.05 se borró por retoque una planta que quedó flotando.
+- `lib/lana/contenido/cap11.ts` registrado. Escenas `cap11/escena_11_{01,02,03,05,06}.webp`; 11.05 y 11.06 rehechas con el sillón y el consultorio completo al fondo.
 - 11.04: seis zonas sobre `cap09/dentadura_20.webp` con `cap11/cepillo_01.webp`; nueva opción `brillo` en `buscar`. Textos propios (no del guion): «Rincones cepillados», «¡Cepillaste todos los rincones!» y las etiquetas de cada zona.
 - La dentadura no muestra la cara interna de todos los dientes («por dentro»): pendiente de que la autora lo confirme.
 - tsc OK, eslint sin errores, 6 tests OK. Sin probar en navegador ni subir.

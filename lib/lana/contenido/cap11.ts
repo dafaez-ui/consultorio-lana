@@ -108,7 +108,7 @@ export const cap11: Pantalla[] = [
       tipo: "recompensa",
       etiqueta: "Tocar la muelita dorada para recogerla",
       sprite: { archivo: "objetos/muelita_11.webp", alt: "Una muelita dorada de lana." },
-      pos: { x: 0.417, y: 0.367, w: 0.066 },
+      pos: { x: 0.421, y: 0.156, w: 0.066 },
     },
   },
 ];

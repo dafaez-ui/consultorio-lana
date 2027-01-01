@@ -302,6 +302,9 @@ export function Lector({
                     </div>
                   ) : null}
                   {activo ? <Hotspot zona={o.zona} etiqueta={o.etiqueta} estado="siguiente" onActivar={() => encontrar(o.id)} /> : null}
+                  {hallado && inter.brillo ? (
+                    <span className="brillo-zona" aria-hidden="true" style={{ left: `${o.zona.x * 100}%`, top: `${o.zona.y * 100}%`, width: `${o.zona.w * 100}%`, height: `${o.zona.h * 100}%` }} />
+                  ) : null}
                   {hallado ? (
                     <span className="hallado" aria-hidden="true" style={{ left: `${(o.zona.x + o.zona.w / 2) * 100}%`, top: `${(o.zona.y + o.zona.h / 2) * 100}%` }}>
                       <Star size={22} fill="currentColor" />

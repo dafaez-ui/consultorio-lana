@@ -127,3 +127,6 @@
 @keyframes frota { 0%, 100% { transform: rotate(0); } 20% { transform: rotate(-9deg); } 40% { transform: rotate(8deg); } 60% { transform: rotate(-7deg); } 80% { transform: rotate(5deg); } }
 .objeto-buscar[data-limpio] { transition-delay: 1s; }
 @media (prefers-reduced-motion: reduce) { .cepillo-limpia { transition: none; } .cepillo-frota { animation: none; } .objeto-buscar[data-limpio] { transition-delay: 0s; } }
+
+/* Rincón ya cepillado: queda iluminado. */
+.brillo-zona { position: absolute; z-index: 1; pointer-events: none; border-radius: 45%; background: radial-gradient(closest-side, rgba(255, 244, 170, .75), rgba(255, 244, 170, 0)); mix-blend-mode: screen; box-shadow: 0 0 18px 6px rgba(255, 228, 120, .55); animation: sube .5s ease-out both; }

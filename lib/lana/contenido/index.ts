@@ -9,6 +9,7 @@ import { cap07 } from "./cap07";
 import { cap08 } from "./cap08";
 import { cap09 } from "./cap09";
 import { cap10 } from "./cap10";
+import { cap11 } from "./cap11";
 import { doceMuelitas } from "./doce-muelitas";
 
 /** Registro de aventuras. Futuras aventuras independientes se añaden aquí. */
@@ -34,6 +35,7 @@ const pantallas: Record<number, Pantalla[]> = {
   8: cap08,
   9: cap09,
   10: cap10,
+  11: cap11,
 };
 
 export function pantallasDe(id: number): Pantalla[] | null {
